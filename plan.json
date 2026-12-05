@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T07:04:08Z",
- "commit": "a2867d4",
+ "generatedAt": "2026-12-05T14:43:58Z",
+ "commit": "602435e",
  "horizonDays": 14,
  "bufferHoursAhead": 30,
  "accounts": [
@@ -59,7 +59,7 @@
     "21:30"
    ],
    "left": {
-    "queue": 10
+    "queue": 6
    }
   },
   {
@@ -2166,49 +2166,9 @@
    "state": "sent"
   },
   {
-   "account": "astrolguru_india",
-   "at": "2026-12-05T07:30:00.000Z",
-   "state": "queued",
-   "title": "वृश्चिक राशि: आपका 2027, 60 सेकंड में",
-   "titleEn": "Scorpio: your 2027",
-   "kind": "year",
-   "area": "",
-   "sign": "Scorpio",
-   "lang": "hi",
-   "folder": "a-042-scorpio-2027-hi",
-   "n": "",
-   "posts": [
-    {
-     "service": "instagram",
-     "status": "queued",
-     "postId": "6b12d42b22b30324791c795b"
-    }
-   ]
-  },
-  {
-   "account": "astrolguru_india",
-   "at": "2026-12-05T13:00:00.000Z",
-   "state": "queued",
-   "title": "मकर राशि: 2027 में 5 काम जो आपको ज़रूर करने हैं",
-   "titleEn": "Capricorn: 5 things you must do in 2027",
-   "kind": "five",
-   "area": "",
-   "sign": "Capricorn",
-   "lang": "hi",
-   "folder": "i-002-capricorn-5-things-hi",
-   "n": "",
-   "posts": [
-    {
-     "service": "instagram",
-     "status": "queued",
-     "postId": "6b12d42c97aa6e49f07840e0"
-    }
-   ]
-  },
-  {
    "account": "astrolguru_spain",
    "at": "2026-12-05T13:00:00.000Z",
-   "state": "queued",
+   "state": "sent",
    "title": "Capricornio: 5 cosas que debes hacer en 2027",
    "titleEn": "Capricorn: 5 things you must do in 2027",
    "kind": "five",
@@ -2220,13 +2180,15 @@
    "posts": [
     {
      "service": "instagram",
-     "status": "queued",
-     "postId": "6b1324688375ebce2d7fa5b9"
+     "status": "sent",
+     "postId": "6b1324688375ebce2d7fa5b9",
+     "link": "https://www.instagram.com/reel/DgkVxlsiz8v/"
     },
     {
      "service": "tiktok",
-     "status": "queued",
-     "postId": "6b1324706a4ff8487fb48215"
+     "status": "sent",
+     "postId": "6b1324706a4ff8487fb48215",
+     "link": "https://tiktok.com/@astrolguru/video/7715804435741412641"
     }
    ]
   },
@@ -2248,12 +2210,12 @@
     },
     {
      "service": "tiktok",
-     "status": "queued",
+     "status": "sent",
      "postId": "6b0bccdc5e276ead9f090ee4"
     },
     {
      "service": "youtube",
-     "status": "queued",
+     "status": "sent",
      "postId": "6b0bccdd64285fb3376d9212"
     }
    ],
@@ -2454,9 +2416,29 @@
   {
    "account": "astrolguru_india",
    "at": "2026-12-06T07:30:00.000Z",
-   "state": "planned",
-   "estimate": true,
-   "title": "Aries: your 2027",
+   "state": "waiting",
+   "title": "वृश्चिक राशि: आपका 2027, 60 सेकंड में",
+   "titleEn": "Scorpio: your 2027",
+   "kind": "year",
+   "area": "",
+   "sign": "Scorpio",
+   "lang": "hi",
+   "folder": "a-042-scorpio-2027-hi",
+   "n": "",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "waiting",
+     "error": "It looks like Buffer has lost authorization to post on your behalf. Please refresh your channel to resume scheduling.",
+     "movedFrom": "2026-12-05T07:30:00.000Z"
+    }
+   ]
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-06T13:00:00.000Z",
+   "state": "waiting",
+   "title": "मेष राशि: आपका 2027, 60 सेकंड में",
    "titleEn": "Aries: your 2027",
    "kind": "year",
    "area": "",
@@ -2464,22 +2446,12 @@
    "lang": "hi",
    "folder": "sg-001-aries-2027-hi",
    "n": "",
-   "posts": []
-  },
-  {
-   "account": "astrolguru_india",
-   "at": "2026-12-06T13:00:00.000Z",
-   "state": "planned",
-   "estimate": true,
-   "title": "Pisces: 5 things you must do in 2027",
-   "titleEn": "Pisces: 5 things you must do in 2027",
-   "kind": "five",
-   "area": "",
-   "sign": "Pisces",
-   "lang": "hi",
-   "folder": "i-001-pisces-5-things-hi",
-   "n": "",
-   "posts": []
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "waiting"
+    }
+   ]
   },
   {
    "account": "astrolguru_spain",
@@ -2519,17 +2491,21 @@
   {
    "account": "astrolguru_india",
    "at": "2026-12-06T16:00:00.000Z",
-   "state": "planned",
-   "estimate": true,
-   "title": "Gemini: your 2027",
-   "titleEn": "Gemini: your 2027",
-   "kind": "year",
+   "state": "waiting",
+   "title": "मीन राशि: 2027 में 5 काम जो आपको ज़रूर करने हैं",
+   "titleEn": "Pisces: 5 things you must do in 2027",
+   "kind": "five",
    "area": "",
-   "sign": "Gemini",
+   "sign": "Pisces",
    "lang": "hi",
-   "folder": "sg-003-gemini-2027-hi",
+   "folder": "i-001-pisces-5-things-hi",
    "n": "",
-   "posts": []
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "waiting"
+    }
+   ]
   },
   {
    "account": "astrolguru",
@@ -2544,10 +2520,11 @@
    "posts": [
     {
      "service": "instagram",
-     "status": "waiting"
+     "status": "queued",
+     "postId": "6b140679f3705dcc30dee45d"
     }
    ],
-   "state": "waiting"
+   "state": "queued"
   },
   {
    "account": "astrolguru_spain",
@@ -2632,17 +2609,21 @@
   {
    "account": "astrolguru_india",
    "at": "2026-12-07T02:30:00.000Z",
-   "state": "planned",
-   "estimate": true,
-   "title": "Libra: your 2027",
-   "titleEn": "Libra: your 2027",
+   "state": "waiting",
+   "title": "मिथुन राशि: आपका 2027, 60 सेकंड में",
+   "titleEn": "Gemini: your 2027",
    "kind": "year",
    "area": "",
-   "sign": "Libra",
+   "sign": "Gemini",
    "lang": "hi",
-   "folder": "a-012-libra-2027-hi",
+   "folder": "sg-003-gemini-2027-hi",
    "n": "",
-   "posts": []
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "waiting"
+    }
+   ]
   },
   {
    "account": "astrolguru",
@@ -2666,32 +2647,42 @@
   {
    "account": "astrolguru_india",
    "at": "2026-12-07T07:30:00.000Z",
-   "state": "planned",
-   "estimate": true,
-   "title": "Sagittarius: your 2027",
-   "titleEn": "Sagittarius: your 2027",
+   "state": "waiting",
+   "title": "तुला राशि: आपका 2027, 60 सेकंड में",
+   "titleEn": "Libra: your 2027",
    "kind": "year",
    "area": "",
-   "sign": "Sagittarius",
+   "sign": "Libra",
    "lang": "hi",
-   "folder": "a-011-sagittarius-2027-hi",
+   "folder": "a-012-libra-2027-hi",
    "n": "",
-   "posts": []
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "waiting"
+    }
+   ]
   },
   {
    "account": "astrolguru_india",
    "at": "2026-12-07T13:00:00.000Z",
-   "state": "planned",
-   "estimate": true,
-   "title": "Leo: your 2027",
-   "titleEn": "Leo: your 2027",
-   "kind": "year",
+   "state": "waiting",
+   "title": "मकर राशि: 2027 में 5 काम जो आपको ज़रूर करने हैं",
+   "titleEn": "Capricorn: 5 things you must do in 2027",
+   "kind": "five",
    "area": "",
-   "sign": "Leo",
+   "sign": "Capricorn",
    "lang": "hi",
-   "folder": "a-003-leo-2027-hi",
+   "folder": "i-002-capricorn-5-things-hi",
    "n": "",
-   "posts": []
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "waiting",
+     "error": "It looks like Buffer has lost authorization to post on your behalf. Please refresh your channel to resume scheduling.",
+     "movedFrom": "2026-12-05T13:00:00.000Z"
+    }
+   ]
   },
   {
    "account": "astrolguru_spain",
@@ -2726,13 +2717,13 @@
    "at": "2026-12-07T16:00:00.000Z",
    "state": "planned",
    "estimate": true,
-   "title": "Cancer: your love life in 2027",
-   "titleEn": "Cancer: your love life in 2027",
-   "kind": "area",
-   "area": "love",
-   "sign": "Cancer",
+   "title": "Sagittarius: your 2027",
+   "titleEn": "Sagittarius: your 2027",
+   "kind": "year",
+   "area": "",
+   "sign": "Sagittarius",
    "lang": "hi",
-   "folder": "a-017-cancer-love-2027-hi",
+   "folder": "a-011-sagittarius-2027-hi",
    "n": "",
    "posts": []
   },
@@ -2821,13 +2812,13 @@
    "at": "2026-12-08T02:30:00.000Z",
    "state": "planned",
    "estimate": true,
-   "title": "In Rahu mahadasha? Breathe",
-   "titleEn": "In Rahu mahadasha? Breathe",
-   "kind": "topic",
+   "title": "Leo: your 2027",
+   "titleEn": "Leo: your 2027",
+   "kind": "year",
    "area": "",
-   "sign": null,
+   "sign": "Leo",
    "lang": "hi",
-   "folder": "ag-005-rahu-mahadasha-hi",
+   "folder": "a-003-leo-2027-hi",
    "n": "",
    "posts": []
   },
@@ -2849,13 +2840,13 @@
    "at": "2026-12-08T07:30:00.000Z",
    "state": "planned",
    "estimate": true,
-   "title": "Taurus: your 2027",
-   "titleEn": "Taurus: your 2027",
-   "kind": "year",
-   "area": "",
-   "sign": "Taurus",
+   "title": "Cancer: your love life in 2027",
+   "titleEn": "Cancer: your love life in 2027",
+   "kind": "area",
+   "area": "love",
+   "sign": "Cancer",
    "lang": "hi",
-   "folder": "sg-002-taurus-2027-hi",
+   "folder": "a-017-cancer-love-2027-hi",
    "n": "",
    "posts": []
   },
@@ -2864,13 +2855,13 @@
    "at": "2026-12-08T13:00:00.000Z",
    "state": "planned",
    "estimate": true,
-   "title": "Virgo: your 2027",
-   "titleEn": "Virgo: your 2027",
-   "kind": "year",
+   "title": "In Rahu mahadasha? Breathe",
+   "titleEn": "In Rahu mahadasha? Breathe",
+   "kind": "topic",
    "area": "",
-   "sign": "Virgo",
+   "sign": null,
    "lang": "hi",
-   "folder": "a-009-virgo-2027-hi",
+   "folder": "ag-005-rahu-mahadasha-hi",
    "n": "",
    "posts": []
   },
@@ -2907,12 +2898,14 @@
    "at": "2026-12-08T16:00:00.000Z",
    "state": "planned",
    "estimate": true,
-   "title": "",
-   "kind": "",
+   "title": "Taurus: your 2027",
+   "titleEn": "Taurus: your 2027",
+   "kind": "year",
    "area": "",
-   "sign": null,
+   "sign": "Taurus",
    "lang": "hi",
-   "series": "main",
+   "folder": "sg-002-taurus-2027-hi",
+   "n": "",
    "posts": []
   },
   {
@@ -2985,12 +2978,14 @@
    "at": "2026-12-09T02:30:00.000Z",
    "state": "planned",
    "estimate": true,
-   "title": "",
-   "kind": "",
+   "title": "Virgo: your 2027",
+   "titleEn": "Virgo: your 2027",
+   "kind": "year",
    "area": "",
-   "sign": null,
+   "sign": "Virgo",
    "lang": "hi",
-   "series": "main",
+   "folder": "a-009-virgo-2027-hi",
+   "n": "",
    "posts": []
   },
   {
@@ -4474,6 +4469,58 @@
    "lang": "en",
    "series": "F",
    "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-19T07:30:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-19T13:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-19T13:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-19T14:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "area",
+   "area": "",
+   "sign": null,
+   "lang": "en",
+   "series": "C",
+   "posts": []
   }
  ],
  "films": [
@@ -5254,6 +5301,16 @@
    ]
   },
   {
+   "folder": "i-007-gemini-5-things",
+   "n": "I7",
+   "kind": "five",
+   "area": "",
+   "sign": "Gemini",
+   "postIds": [
+    "6b140679f3705dcc30dee45d"
+   ]
+  },
+  {
    "folder": "l-002-taurus-virgo",
    "n": "L2",
    "kind": "pair",
@@ -5387,26 +5444,6 @@
    "sign": "Pisces",
    "postIds": [
     "6b127f61881f644bb5c9d34b"
-   ]
-  },
-  {
-   "folder": "a-042-scorpio-2027-hi",
-   "n": "",
-   "kind": "year",
-   "area": "",
-   "sign": "Scorpio",
-   "postIds": [
-    "6b12d42b22b30324791c795b"
-   ]
-  },
-  {
-   "folder": "i-002-capricorn-5-things-hi",
-   "n": "",
-   "kind": "five",
-   "area": "",
-   "sign": "Capricorn",
-   "postIds": [
-    "6b12d42c97aa6e49f07840e0"
    ]
   },
   {
