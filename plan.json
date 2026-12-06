@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T10:33:20Z",
- "commit": "c015009",
+ "generatedAt": "2026-12-06T14:56:04Z",
+ "commit": "7c1189e",
  "horizonDays": 14,
  "bufferHoursAhead": 30,
  "accounts": [
@@ -59,7 +59,7 @@
     "21:30"
    ],
    "left": {
-    "queue": 6
+    "queue": 2
    }
   },
   {
@@ -80,7 +80,7 @@
     "21:30"
    ],
    "left": {
-    "queue": 6
+    "queue": 7
    }
   }
  ],
@@ -2336,17 +2336,18 @@
    "posts": [
     {
      "service": "instagram",
-     "status": "queued",
-     "postId": "6b13aae2553e4aa09cf2fe5a"
+     "status": "sent",
+     "postId": "6b13aae2553e4aa09cf2fe5a",
+     "link": "https://www.instagram.com/reel/DgmRQfDhZBo/"
     }
    ],
    "notAfter": "2026-12-11T00:30:00.000Z",
-   "state": "queued"
+   "state": "sent"
   },
   {
    "account": "astrolguru_india",
    "at": "2026-12-06T13:00:00.000Z",
-   "state": "queued",
+   "state": "sent",
    "title": "वृश्चिक राशि: आपका 2027, 60 सेकंड में",
    "titleEn": "Scorpio: your 2027",
    "kind": "year",
@@ -2358,8 +2359,9 @@
    "posts": [
     {
      "service": "instagram",
-     "status": "queued",
+     "status": "sent",
      "postId": "6b1539e58f3fff7d72e18d18",
+     "link": "https://www.instagram.com/reel/Dgm6fbuJIkV/",
      "movedFrom": "2026-12-05T07:30:00.000Z"
     }
    ]
@@ -2367,7 +2369,7 @@
   {
    "account": "astrolguru_spain",
    "at": "2026-12-06T13:00:00.000Z",
-   "state": "queued",
+   "state": "sent",
    "title": "Aries: tu 2027 en 60 segundos",
    "titleEn": "Aries: your 2027",
    "kind": "year",
@@ -2379,13 +2381,15 @@
    "posts": [
     {
      "service": "instagram",
-     "status": "queued",
-     "postId": "6b148af41835e1e9e9eead97"
+     "status": "sent",
+     "postId": "6b148af41835e1e9e9eead97",
+     "link": "https://www.instagram.com/reel/Dgm6iQthkff/"
     },
     {
      "service": "tiktok",
-     "status": "queued",
-     "postId": "6b1478508f3fff7d728941f1"
+     "status": "sent",
+     "postId": "6b1478508f3fff7d728941f1",
+     "link": "https://tiktok.com/@astrolguru/video/7716175510413249825"
     }
    ]
   },
@@ -2696,10 +2700,46 @@
    "posts": [
     {
      "service": "instagram",
-     "status": "waiting"
+     "status": "queued",
+     "postId": "6b1557fa917a597febc0288e"
     }
    ],
-   "state": "waiting"
+   "state": "queued"
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-07T14:00:00.000Z",
+   "state": "queued",
+   "title": "3, 12, 21 या 30 तारीख को जन्मे हैं? आपका 2027",
+   "titleEn": "Born on the 3rd, 12th, 21st or 30th? Your 2027",
+   "kind": "birth",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "folder": "j-004-born-3-12-21-30-hi",
+   "n": "J4",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "queued",
+     "postId": "6b1577814fccdeeaa8885cd7"
+    }
+   ]
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-07T14:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "Born on the 3rd, 12th, 21st or 30th? Your 2027",
+   "titleEn": "Born on the 3rd, 12th, 21st or 30th? Your 2027",
+   "kind": "birth",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "folder": "j-004-born-3-12-21-30-es",
+   "n": "J4",
+   "posts": []
   },
   {
    "account": "astrolguru_india",
@@ -2735,10 +2775,11 @@
    "posts": [
     {
      "service": "instagram",
-     "status": "waiting"
+     "status": "queued",
+     "postId": "6b1557fc8f3fff7d72f18284"
     }
    ],
-   "state": "waiting"
+   "state": "queued"
   },
   {
    "account": "astrolguru_spain",
@@ -2885,9 +2926,8 @@
   {
    "account": "astrolguru_india",
    "at": "2026-12-08T13:00:00.000Z",
-   "state": "planned",
-   "estimate": true,
-   "title": "Sagittarius: your 2027",
+   "state": "waiting",
+   "title": "धनु राशि: आपका 2027, 60 सेकंड में",
    "titleEn": "Sagittarius: your 2027",
    "kind": "year",
    "area": "",
@@ -2895,7 +2935,12 @@
    "lang": "hi",
    "folder": "a-011-sagittarius-2027-hi",
    "n": "",
-   "posts": []
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "waiting"
+    }
+   ]
   },
   {
    "account": "astrolguru_spain",
@@ -2928,9 +2973,8 @@
   {
    "account": "astrolguru_india",
    "at": "2026-12-08T16:00:00.000Z",
-   "state": "planned",
-   "estimate": true,
-   "title": "Leo: your 2027",
+   "state": "waiting",
+   "title": "सिंह राशि: आपका 2027, 60 सेकंड में",
    "titleEn": "Leo: your 2027",
    "kind": "year",
    "area": "",
@@ -2938,7 +2982,12 @@
    "lang": "hi",
    "folder": "a-003-leo-2027-hi",
    "n": "",
-   "posts": []
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "waiting"
+    }
+   ]
   },
   {
    "account": "astrolguru",
@@ -3012,9 +3061,8 @@
   {
    "account": "astrolguru_india",
    "at": "2026-12-09T02:30:00.000Z",
-   "state": "planned",
-   "estimate": true,
-   "title": "Cancer: your love life in 2027",
+   "state": "waiting",
+   "title": "कर्क राशि: 2027 में आपकी लव लाइफ़",
    "titleEn": "Cancer: your love life in 2027",
    "kind": "area",
    "area": "love",
@@ -3022,7 +3070,12 @@
    "lang": "hi",
    "folder": "a-017-cancer-love-2027-hi",
    "n": "",
-   "posts": []
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "waiting"
+    }
+   ]
   },
   {
    "account": "astrolguru",
@@ -3040,9 +3093,8 @@
   {
    "account": "astrolguru_india",
    "at": "2026-12-09T07:30:00.000Z",
-   "state": "planned",
-   "estimate": true,
-   "title": "In Rahu mahadasha? Breathe",
+   "state": "waiting",
+   "title": "राहु महादशा: वो 18 साल जिनसे सब डरते हैं",
    "titleEn": "In Rahu mahadasha? Breathe",
    "kind": "topic",
    "area": "",
@@ -3050,7 +3102,12 @@
    "lang": "hi",
    "folder": "ag-005-rahu-mahadasha-hi",
    "n": "",
-   "posts": []
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "waiting"
+    }
+   ]
   },
   {
    "account": "astrolguru_india",
@@ -4667,6 +4724,45 @@
    "lang": "hi",
    "series": "main",
    "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-20T13:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-20T13:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-20T14:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "area",
+   "area": "",
+   "sign": null,
+   "lang": "en",
+   "series": "C",
+   "posts": []
   }
  ],
  "films": [
@@ -5500,6 +5596,26 @@
    ]
   },
   {
+   "folder": "j-004-born-3-12-21-30",
+   "n": "J4",
+   "kind": "birth",
+   "area": "",
+   "sign": null,
+   "postIds": [
+    "6b1557fa917a597febc0288e"
+   ]
+  },
+  {
+   "folder": "i-008-libra-5-things",
+   "n": "I8",
+   "kind": "five",
+   "area": "",
+   "sign": "Libra",
+   "postIds": [
+    "6b1557fc8f3fff7d72f18284"
+   ]
+  },
+  {
    "folder": "t-001-full-moon-nov24",
    "n": "list",
    "kind": "list",
@@ -5770,6 +5886,16 @@
    "postIds": [
     "6b148af71835e1e9e9eeae51",
     "6b1478548f3fff7d72894400"
+   ]
+  },
+  {
+   "folder": "j-004-born-3-12-21-30-hi",
+   "n": "J4",
+   "kind": "birth",
+   "area": "",
+   "sign": null,
+   "postIds": [
+    "6b1577814fccdeeaa8885cd7"
    ]
   }
  ],
