@@ -1,0 +1,7043 @@
+{
+ "generatedAt": "2026-12-12T10:32:40Z",
+ "commit": "e7a6224",
+ "horizonDays": 14,
+ "bufferHoursAhead": 30,
+ "accounts": [
+  {
+   "key": "astrolguru",
+   "name": "astrolguru",
+   "lang": "en",
+   "buffer": "1",
+   "services": [
+    "youtube",
+    "instagram"
+   ],
+   "tz": "America/New_York",
+   "tzName": "ET",
+   "slots": [
+    "02:00",
+    "12:00",
+    "17:00",
+    "20:00",
+    "23:00"
+   ],
+   "slotKinds": {},
+   "left": {
+    "character": 23,
+    "situation": 12,
+    "pair": 32,
+    "myth": 19,
+    "year": 0,
+    "area": 12,
+    "better": 8,
+    "avoid": 11,
+    "five": 0,
+    "birth": 5,
+    "event": 17
+   },
+   "paused": {
+    "famous": "The owner, Nov 30 2026: \"Remove famous people reel from the mix entirely for now please. We'll remake the list and then put it back.\" Remove this key only when the owner says the reels are back.",
+    "situation": "The owner, Dec 7 2026, after the myth sample: \"Schedule this as a new category please - 5th video, going out everyday.\" The fifth slot (5:00 PM ET) carries the myth film (M) every day from Dec 9 2026;",
+    "birth": "The owner, Dec 7 2026 evening: \"Lets get rid of this [the birth-date films] - and now alternate love / career / money with the harry potter videos please\". No J film is made, in any language; the 9:00",
+    "year": "The owner, Dec 8 2026: \"Drop this category [A, best year] please - entirely. And instead lets do 5 things you need to avoid in 2027, starting immediately.\" No A film is made, in any language on the ma",
+    "avoid": "The owner, Dec 8 2026: \"I don't like this category\" ... \"Take it off please.\" V is paused (v_paused). Make no V film. The 8:00 PM ET slot (02:00 Vienna) waits for the owner's new sign-2027 category (a",
+    "myth": "The owner, Dec 11 2026: \"Remove the myths slot completely and also the videos.\" No M film is made; the 5:00 PM ET slot (23:00 Vienna) is out of slots_et. Remove this key only when the owner brings myt",
+    "pair": "The owner, Dec 11 2026: \"Remove - Compatibility videos entirely.\" No L (couples) film is made; the 11:00 PM ET slot (05:00 Vienna) carries C (love, career or money) every day. Remove this key only whe",
+    "better": "the owner, Dec 11 2026 night: replaced by the new categories (POV jokes, planets in signs, meet the planets, rankings, teach-something)",
+    "area": "the owner, Dec 11 2026 night: replaced by the new categories (POV jokes, planets in signs, meet the planets, rankings, teach-something)",
+    "event": "the owner, Dec 11 2026 night: replaced by the new categories (POV jokes, planets in signs, meet the planets, rankings, teach-something)",
+    "five": "the owner, Dec 11 2026 night: replaced by the new categories (POV jokes, planets in signs, meet the planets, rankings, teach-something)"
+   }
+  },
+  {
+   "key": "astrolguru_india",
+   "name": "astrolguru_india",
+   "lang": "hi",
+   "buffer": "2",
+   "services": [
+    "instagram",
+    "facebook"
+   ],
+   "tz": "Asia/Kolkata",
+   "tzName": "IST",
+   "slots": [
+    "08:00",
+    "13:00",
+    "18:30",
+    "21:30"
+   ],
+   "left": {
+    "queue": 2
+   }
+  },
+  {
+   "key": "astrolguru_spain",
+   "name": "astrolguru_spain",
+   "lang": "es",
+   "buffer": "2",
+   "services": [
+    "instagram",
+    "tiktok"
+   ],
+   "tz": "Europe/Madrid",
+   "tzName": "Madrid",
+   "slots": [
+    "02:00",
+    "14:00",
+    "19:00",
+    "21:30"
+   ],
+   "left": {
+    "queue": 2
+   }
+  }
+ ],
+ "items": [
+  {
+   "account": "astrolguru",
+   "at": "2026-11-21T14:00:00.000Z",
+   "title": "Cancer: your 2027 in 60 seconds",
+   "kind": "year",
+   "area": "",
+   "sign": "Cancer",
+   "lang": "en",
+   "folder": "sg-004-cancer-2027",
+   "n": "sg-004-cancer-2027",
+   "posts": [
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b00b53620a2d09a0aadd6aa"
+    },
+    {
+     "service": "youtube",
+     "status": "sent",
+     "postId": "6b00b5379ffbc8503cd60b02"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b00b538d9cbb430a1f772b3"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-11-21T20:00:00.000Z",
+   "title": "Saturn in the 7th house",
+   "kind": "topic",
+   "area": "",
+   "sign": null,
+   "lang": "en",
+   "folder": "ag-007-saturn-7th-house",
+   "n": "ag-007-saturn-7th-house",
+   "posts": [
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b00b53b20a2d09a0aaddaf3"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b00b53c20a2d09a0aaddb79"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-11-22T01:00:00.000Z",
+   "title": "Pisces: your 2027 in 60 seconds",
+   "kind": "year",
+   "area": "",
+   "sign": "Pisces",
+   "lang": "en",
+   "folder": "a-002-pisces-2027",
+   "n": "A2",
+   "posts": [
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b00bcba5102766245d4c9a3"
+    },
+    {
+     "service": "youtube",
+     "status": "sent",
+     "postId": "6b00bcbb9ffbc8503cd8f2f7"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b00bcbcdd205ed77999fb28"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-11-22T14:00:00.000Z",
+   "title": "Taurus, Virgo, Capricorn: your week ahead (Nov 23-29)",
+   "kind": "week",
+   "area": "",
+   "sign": "Taurus",
+   "lang": "en",
+   "folder": "wk-20261123-earth",
+   "n": "wk-20261123-earth",
+   "posts": [
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b00b541dd205ed77996c4a4"
+    },
+    {
+     "service": "youtube",
+     "status": "sent",
+     "postId": "6b00b542d9cbb430a1f7777b"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b00b543d9cbb430a1f777cf"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-11-22T15:08:58.000Z",
+   "title": "When will you get a job? What your chart looks at",
+   "kind": "topic",
+   "area": "",
+   "sign": null,
+   "lang": "en",
+   "folder": "ag-008-when-job",
+   "n": "ag-008-when-job",
+   "posts": [
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b00b5445102766245d1b706"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b00b5455102766245d1b76e"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-11-23T01:00:00.000Z",
+   "title": "Leo: your 2027 in 60 seconds",
+   "kind": "year",
+   "area": "",
+   "sign": "Leo",
+   "lang": "en",
+   "folder": "a-003-leo-2027",
+   "n": "A3",
+   "posts": [
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b013ac7dd205ed779c434ca"
+    },
+    {
+     "service": "youtube",
+     "status": "sent",
+     "postId": "6b013ac820a2d09a0adb3689"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b013ac8d9cbb430a1252b9b"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-11-23T14:00:00.000Z",
+   "title": "Libra: tired of fighting small battles every day?",
+   "kind": "now",
+   "area": "",
+   "sign": "Libra",
+   "lang": "en",
+   "folder": "c-004-libra-now",
+   "n": "C4",
+   "posts": [
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b03e189a6de38de9ec60fe7"
+    },
+    {
+     "service": "youtube",
+     "status": "sent",
+     "postId": "6b03e18ad5eabfb8cc10c8e4"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b03e18bd864a011052a1eff"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-11-23T20:00:00.000Z",
+   "title": "Rahu: why you fall too hard, too fast",
+   "kind": "topic",
+   "area": "",
+   "sign": null,
+   "lang": "en",
+   "folder": "b-011-rahu-in-5th",
+   "n": "11",
+   "posts": [
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b013b5dd9cbb430a1254dea"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b013b5e5e993799d858d0d3"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-11-24T01:00:00.000Z",
+   "title": "Capricorn: your 2027 in 60 seconds",
+   "kind": "year",
+   "area": "",
+   "sign": "Capricorn",
+   "lang": "en",
+   "folder": "a-006-capricorn-2027",
+   "n": "A6",
+   "posts": [
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b034020846b0ee907af72c0"
+    },
+    {
+     "service": "youtube",
+     "status": "sent",
+     "postId": "6b034021c72676f5e95387ec"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b034021c72676f5e9538816"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-11-24T14:00:00.000Z",
+   "title": "Virgo: your love life right now",
+   "kind": "area",
+   "area": "love",
+   "sign": "Virgo",
+   "lang": "en",
+   "folder": "c-002-virgo-love-now",
+   "n": "C2",
+   "posts": [
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b028dd2d864a01105a149c0"
+    },
+    {
+     "service": "youtube",
+     "status": "sent",
+     "postId": "6b028dd302479690922c492f"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b028dd302479690922c4961"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-11-24T17:00:00.000Z",
+   "title": "Scorpio: why your career struggled in 2026, and when it turns",
+   "kind": "area",
+   "area": "career",
+   "sign": "Scorpio",
+   "lang": "en",
+   "folder": "d-001-scorpio-career",
+   "n": "D1",
+   "posts": [
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b051cb69a4bd32ca3f67877"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b051cb76734c08a26b3da73"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-11-24T20:00:00.000Z",
+   "title": "Where will you meet your spouse?",
+   "kind": "topic",
+   "area": "",
+   "sign": null,
+   "lang": "en",
+   "folder": "b-012-meet-spouse",
+   "n": "12",
+   "posts": [
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b028dd5cc364169c1327120"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b028dd5cc364169c1327149"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-11-25T01:00:00.000Z",
+   "title": "Aquarius: your 2027 in 60 seconds",
+   "kind": "year",
+   "area": "",
+   "sign": "Aquarius",
+   "lang": "en",
+   "folder": "a-008-aquarius-2027",
+   "n": "A8",
+   "posts": [
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b034027846b0ee907af78a7"
+    },
+    {
+     "service": "youtube",
+     "status": "sent",
+     "postId": "6b034028bf5d5a73b6b62760"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b034028c72676f5e9538d77"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-11-25T14:00:00.000Z",
+   "title": "Cancer: your love life in 2027",
+   "kind": "area",
+   "area": "love",
+   "sign": "Cancer",
+   "lang": "en",
+   "folder": "a-017-cancer-love-2027",
+   "n": "C6",
+   "posts": [
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b03e191cc364169c1b92cb4"
+    },
+    {
+     "service": "youtube",
+     "status": "sent",
+     "postId": "6b03e191cc364169c1b92d09"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b03e192c72676f5e991c787"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-11-25T20:00:00.000Z",
+   "title": "All about Aries in 60 seconds",
+   "kind": "sign",
+   "area": "",
+   "sign": null,
+   "lang": "en",
+   "folder": "all-001-aries",
+   "n": "E1",
+   "posts": [
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b03e194d864a011052a2189"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b03e194a6de38de9ec61743"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-11-26T01:00:00.000Z",
+   "title": "Sagittarius: your 2027 in 60 seconds",
+   "kind": "year",
+   "area": "",
+   "sign": "Sagittarius",
+   "lang": "en",
+   "folder": "a-011-sagittarius-2027",
+   "n": "A11",
+   "posts": [
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b03402a846b0ee907af79d9"
+    },
+    {
+     "service": "youtube",
+     "status": "sent",
+     "postId": "6b03402abf5d5a73b6b62892"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b03402bd5eabfb8ccd23354"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-11-26T14:00:00.000Z",
+   "title": "Gemini: your career in 2027, and when the pressure eases",
+   "kind": "area",
+   "area": "career",
+   "sign": "Gemini",
+   "lang": "en",
+   "folder": "a-031-gemini-career-2027",
+   "n": "A31",
+   "posts": [
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b0533e9060d9b6482533026"
+    },
+    {
+     "service": "youtube",
+     "status": "sent",
+     "postId": "6b0533e9060d9b6482533070"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b0533eaf1f043512327c31f"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-11-26T17:00:00.000Z",
+   "title": "All about Scorpio in 60 seconds",
+   "kind": "sign",
+   "area": "",
+   "sign": null,
+   "lang": "en",
+   "folder": "all-002-scorpio",
+   "n": "E2",
+   "posts": [
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b07d791d96a331f4a69430c"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b07d792d96a331f4a694363"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-11-26T20:00:00.000Z",
+   "title": "Cancer: Rahu and Ketu change signs on December 5",
+   "kind": "event",
+   "area": "",
+   "sign": "Cancer",
+   "lang": "en",
+   "folder": "f-001-cancer-nodes",
+   "n": "F1",
+   "posts": [
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b0533ebca4899309e656cb9"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b0533ec286252d7383d8f75"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-11-26T22:00:00.000Z",
+   "title": "Aries: who are you compatible with?",
+   "kind": "sign",
+   "area": "",
+   "sign": "Aries",
+   "lang": "en",
+   "folder": "cmp-001-aries",
+   "n": "CMP1",
+   "posts": [
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b0767e1b8e2338b856d5f87"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b0767e2b96dd8d3516bec59"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-11-27T01:00:00.000Z",
+   "title": "Virgo: your 2027 in 60 seconds",
+   "kind": "year",
+   "area": "",
+   "sign": "Virgo",
+   "lang": "en",
+   "folder": "a-009-virgo-2027",
+   "n": "A9",
+   "posts": [
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b0533ed286252d7383d8fe8"
+    },
+    {
+     "service": "youtube",
+     "status": "sent",
+     "postId": "6b0533ee31056e7b6e7e6fc1"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-11-27T14:00:00.000Z",
+   "title": "Scorpio: your love life in 2027",
+   "kind": "area",
+   "area": "love",
+   "sign": "Scorpio",
+   "lang": "en",
+   "folder": "a-013-scorpio-love-2027",
+   "n": "A13",
+   "posts": [
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b06860622dfb7833a896e33"
+    },
+    {
+     "service": "youtube",
+     "status": "sent",
+     "postId": "6b06860740e1d58d1206bb31"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b068608c68d7845a48b7c08"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-11-27T17:00:00.000Z",
+   "title": "All about Gemini in 60 seconds",
+   "kind": "sign",
+   "area": "",
+   "sign": null,
+   "lang": "en",
+   "folder": "all-003-gemini",
+   "n": "E3",
+   "posts": [
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b07d793d96a331f4a6943ef"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b07d7947cb39d7aa357c55b"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-11-27T20:00:00.000Z",
+   "title": "Rahu's last years: why it gets bumpy before it turns",
+   "kind": "topic",
+   "area": "",
+   "sign": null,
+   "lang": "en",
+   "folder": "b-017-rahu-last-years",
+   "n": "17",
+   "posts": [
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b06860e40e1d58d1206be88"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b06860f9cddd8483ab7b0ba"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-11-28T01:00:00.000Z",
+   "title": "Libra: your 2027 in 60 seconds",
+   "kind": "year",
+   "area": "",
+   "sign": "Libra",
+   "lang": "en",
+   "folder": "a-012-libra-2027",
+   "n": "A12",
+   "posts": [
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b068611b6204bca46d38209"
+    },
+    {
+     "service": "youtube",
+     "status": "sent",
+     "postId": "6b068611b6204bca46d38255"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-11-28T14:00:00.000Z",
+   "title": "Capricorn: your love life in 2027",
+   "kind": "area",
+   "area": "love",
+   "sign": "Capricorn",
+   "lang": "en",
+   "folder": "c-018-capricorn-love-2027",
+   "n": "A18",
+   "posts": [
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b07d79663939e1d007c62d5"
+    },
+    {
+     "service": "youtube",
+     "status": "sent",
+     "postId": "6b07d79617fc84b971ad0f8c"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b07d797f13f49a9259b6290"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-11-28T17:00:00.000Z",
+   "title": "All about Leo in 60 seconds",
+   "kind": "sign",
+   "area": "",
+   "sign": null,
+   "lang": "en",
+   "folder": "all-004-leo",
+   "n": "E4",
+   "posts": [
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b09292b049983dcfb96306d"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b0afc24b9b186a7f7ba0047"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-11-28T20:00:00.000Z",
+   "title": "Aries: Rahu and Ketu change signs on December 5",
+   "kind": "event",
+   "area": "",
+   "sign": "Aries",
+   "lang": "en",
+   "folder": "f-003-aries-nodes",
+   "n": "F3",
+   "posts": [
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b09292c049983dcfb9631de"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b0afc265b62080e00235237"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-11-28T22:00:00.000Z",
+   "title": "Libra: your 2027 in 60 seconds",
+   "kind": "year",
+   "area": "",
+   "sign": "Libra",
+   "lang": "en",
+   "folder": "a-012-libra-2027",
+   "n": "A12",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b0afc29c2294c5dfcdb82a2"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-11-29T01:00:00.000Z",
+   "title": "Pisces: your 2027",
+   "kind": "year",
+   "area": "",
+   "sign": "Pisces",
+   "lang": "en",
+   "folder": "a-037-pisces-2027",
+   "n": "A37",
+   "posts": [
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b092931776ce21276f2e6b0"
+    },
+    {
+     "service": "youtube",
+     "status": "sent",
+     "postId": "6b0929321fd46e62e71e482c"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b0afc2ab9b186a7f7ba0905"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-11-29T14:00:00.000Z",
+   "title": "Virgo: your money in 2027",
+   "kind": "area",
+   "area": "money",
+   "sign": "Virgo",
+   "lang": "en",
+   "folder": "a-033-virgo-money-2027",
+   "n": "A33",
+   "posts": [
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b092934776ce21276f2e730"
+    },
+    {
+     "service": "youtube",
+     "status": "sent",
+     "postId": "6b092934062ed764a8ef7ade"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b0afc2c4922b25e3fc7e6a9"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-11-29T17:00:00.000Z",
+   "title": "Famous Scorpios, just like you",
+   "kind": "famous",
+   "area": "",
+   "sign": "Scorpio",
+   "lang": "en",
+   "folder": "fam-001-scorpio",
+   "n": "G1",
+   "posts": [
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b0a8083d7e53b12ebe80224"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b0afc2eb9b186a7f7ba0b82"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-11-29T22:00:00.000Z",
+   "title": "Virgo: your 2027 in 60 seconds",
+   "kind": "year",
+   "area": "",
+   "sign": "Virgo",
+   "lang": "en",
+   "folder": "a-009-virgo-2027",
+   "n": "A9",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b0afc32c2294c5dfcdb8a93"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-11-30T01:00:00.000Z",
+   "title": "Cancer: your 2027",
+   "kind": "year",
+   "area": "",
+   "sign": "Cancer",
+   "lang": "en",
+   "folder": "a-038-cancer-2027",
+   "n": "A38",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b0afc345b62080e00235b11"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-11-30T01:00:00.000Z",
+   "title": "Libra: your 2027 in 60 seconds",
+   "kind": "year",
+   "area": "",
+   "sign": "Libra",
+   "lang": "en",
+   "folder": "a-012-libra-2027",
+   "n": "A12",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b0c86c77409e3e862aaa2e6"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-11-30T14:00:00.000Z",
+   "title": "Pisces: your money in 2027",
+   "kind": "area",
+   "area": "money",
+   "sign": "Pisces",
+   "lang": "en",
+   "folder": "a-026-pisces-money-2027",
+   "n": "A26",
+   "posts": [
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b0a808bfe7140cdac9a6639"
+    },
+    {
+     "service": "youtube",
+     "status": "sent",
+     "postId": "6b0a808cd089f5457197347a"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b0afc364922b25e3fc7ea8b"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-11-30T17:00:00.000Z",
+   "title": "Famous Libras, just like you",
+   "kind": "famous",
+   "area": "",
+   "sign": "Libra",
+   "lang": "en",
+   "folder": "fam-002-libra",
+   "n": "G2",
+   "posts": [
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b0bc20b5e276ead9f052648"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b0c8165ccd8867028249331"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-11-30T17:18:00.000Z",
+   "title": "Pisces: 5 things you must do in 2027",
+   "kind": "five",
+   "area": "",
+   "sign": "Pisces",
+   "lang": "en",
+   "folder": "i-001-pisces-5-things",
+   "n": "I1",
+   "posts": [
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b0dae4342dcfbc402a04a55"
+    },
+    {
+     "service": "youtube",
+     "status": "sent",
+     "postId": "6b0dae4485c239eb779efc45"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b0dae46935a1cc47edd7981"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-11-30T20:00:00.000Z",
+   "title": "Aquarius: Rahu and Ketu change signs on December 5",
+   "kind": "event",
+   "area": "",
+   "sign": "Aquarius",
+   "lang": "en",
+   "folder": "f-006-aquarius-nodes",
+   "n": "F6",
+   "posts": [
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b0bccd45d4376bde30f0281"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b0c81673e3c740122dee584"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-01T01:00:00.000Z",
+   "title": "Virgo: your 2027 in 60 seconds",
+   "kind": "year",
+   "area": "",
+   "sign": "Virgo",
+   "lang": "en",
+   "folder": "a-009-virgo-2027",
+   "n": "A9",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b0afc32c2294c5dfcdb8a93"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-01T08:20:00.000Z",
+   "title": "Virgo: your 2027",
+   "kind": "year",
+   "area": "",
+   "sign": "Virgo",
+   "lang": "en",
+   "folder": "a-009-virgo-2027",
+   "n": "A9",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b0e82c9573fd523b5139d44"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-01T14:43:00.000Z",
+   "title": "Virgo: your 2027",
+   "kind": "year",
+   "area": "",
+   "sign": "Virgo",
+   "lang": "en",
+   "folder": "a-009-virgo-2027",
+   "n": "A9",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b0c816b7409e3e862a800b9"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-01T17:00:00.000Z",
+   "title": "Capricorn: 5 things you must do in 2027",
+   "kind": "five",
+   "area": "",
+   "sign": "Capricorn",
+   "lang": "en",
+   "folder": "i-002-capricorn-5-things",
+   "n": "I2",
+   "posts": [
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b0e70ac48bc0a8b6eeb6e61"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b0e70ae0da1630b29d0d402"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-02T01:00:00.000Z",
+   "title": "Scorpio: your 2027",
+   "kind": "year",
+   "area": "",
+   "sign": "Scorpio",
+   "lang": "en",
+   "folder": "a-042-scorpio-2027",
+   "n": "A42",
+   "posts": [
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b0d1865f861a56d8762e9c1"
+    },
+    {
+     "service": "youtube",
+     "status": "sent",
+     "postId": "6b0d1866f3fb620256a527d2"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b0d1866fdca5b48943dc780"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-02T03:30:00.000Z",
+   "title": "Born on the 4th, 13th, 22nd or 31st? Your 2027",
+   "kind": "birth",
+   "area": "",
+   "sign": null,
+   "lang": "en",
+   "folder": "j-001-born-4-13-22-31",
+   "n": "J1",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b0eb7352b5c0cc668807499",
+     "link": "https://www.instagram.com/reel/Dgbl8ZfhNuF/"
+    },
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b0eab6a1aaeadf702c956f2"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-02T07:00:00.000Z",
+   "title": "Cancer: Rahu and Ketu change signs on December 5",
+   "kind": "event",
+   "area": "",
+   "sign": "Cancer",
+   "lang": "en",
+   "folder": "f-001-cancer-nodes",
+   "n": "F1",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b0d13bcccd88670286739f1"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-02T14:00:00.000Z",
+   "title": "Gemini: your career in 2027",
+   "kind": "area",
+   "area": "career",
+   "sign": "Gemini",
+   "lang": "en",
+   "folder": "a-031-gemini-career-2027",
+   "n": "A31",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b0e6520ea667602cb922359"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-02T17:00:00.000Z",
+   "title": "Born on the 8th, 17th or 26th? Your 2027",
+   "kind": "birth",
+   "area": "",
+   "sign": null,
+   "lang": "en",
+   "folder": "j-002-born-8-17-26",
+   "n": "J2",
+   "posts": [
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b101088c8fd4a300f3cc797",
+     "link": "https://tiktok.com/@astrolguru/video/7714753373416738081"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b10108ac8fd4a300f3ccacc",
+     "link": "https://www.instagram.com/reel/DgdC-YPMY2s/"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-02T22:00:00.000Z",
+   "title": "Cancer: 5 things you must do in 2027",
+   "kind": "five",
+   "area": "",
+   "sign": "Cancer",
+   "lang": "en",
+   "folder": "i-003-cancer-5-things",
+   "n": "I3",
+   "posts": [
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b10103460f4a9e9a54889f8",
+     "link": "https://tiktok.com/@astrolguru/video/7714830215746161953"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b1010382aec3e7dab9cc7cd",
+     "link": "https://www.instagram.com/reel/DgdlGgKMhE-/"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-03T01:00:00.000Z",
+   "title": "Cancer: your 2027",
+   "kind": "year",
+   "area": "",
+   "sign": "Cancer",
+   "lang": "en",
+   "folder": "a-038-cancer-2027",
+   "n": "A38",
+   "posts": [
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b0a8089d7e53b12ebe80447"
+    },
+    {
+     "service": "youtube",
+     "status": "sent",
+     "postId": "6b0a808ad718580fbd68e051"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-03T07:00:00.000Z",
+   "title": "Libra: Rahu and Ketu change signs on December 5",
+   "kind": "event",
+   "area": "",
+   "sign": "Libra",
+   "lang": "en",
+   "folder": "f-005-libra-nodes",
+   "n": "F5",
+   "posts": [
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b0e70b010c83b182a9dd3f8"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b0e70b1d9c179bf35604c60"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-03T14:00:00.000Z",
+   "title": "Aries: your career in 2027",
+   "kind": "area",
+   "area": "career",
+   "sign": "Aries",
+   "lang": "en",
+   "folder": "a-028-aries-career-2027",
+   "n": "A28",
+   "posts": [
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b1010312aec3e7dab9cc577",
+     "link": "https://tiktok.com/@astrolguru/video/7715078400163040545"
+    },
+    {
+     "service": "youtube",
+     "status": "sent",
+     "postId": "6b1010352aec3e7dab9cc6ce",
+     "link": "https://www.youtube.com/shorts/kiwtn6_7U4A"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b101036ac2425ed99407921",
+     "link": "https://www.instagram.com/reel/DgfTK1vq0Qh/"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-03T17:00:00.000Z",
+   "title": "Scorpio: 5 things you must do in 2027",
+   "kind": "five",
+   "area": "",
+   "sign": "Scorpio",
+   "lang": "en",
+   "folder": "i-005-scorpio-5-things",
+   "n": "I5",
+   "posts": [
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b110f7ff2ff418fa8b8f58a",
+     "link": "https://tiktok.com/@astrolguru/video/7715124466195369255"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b110f82f2ff418fa8b8f67d",
+     "link": "https://www.instagram.com/reel/Dgfn4WAh80f/"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-04T01:00:00.000Z",
+   "title": "Pisces: your 2027",
+   "kind": "year",
+   "area": "",
+   "sign": "Pisces",
+   "lang": "en",
+   "folder": "a-037-pisces-2027",
+   "n": "A37",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b10bac3f45a8107a9706d06",
+     "link": "https://www.instagram.com/reel/DggemEYqdha/"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-04T01:00:00.000Z",
+   "state": "sent",
+   "title": "Capricornio: tu 2027 en 60 segundos",
+   "titleEn": "Capricorn: your 2027",
+   "kind": "year",
+   "area": "",
+   "sign": "Capricorn",
+   "lang": "es",
+   "folder": "a-006-capricorn-2027-es",
+   "n": "",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b11cb03a020c73406d61057",
+     "link": "https://www.instagram.com/reel/DggegaJBgA-/"
+    }
+   ]
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-04T07:00:00.000Z",
+   "title": "Taurus: Rahu and Ketu change signs on December 5",
+   "kind": "event",
+   "area": "",
+   "sign": "Taurus",
+   "lang": "en",
+   "folder": "f-007-taurus-nodes",
+   "n": "F7",
+   "posts": [
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b0e70b248bc0a8b6eeb74d1"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b0e70b348bc0a8b6eeb755a"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-04T08:56:00.000Z",
+   "state": "sent",
+   "title": "मकर राशि: आपका 2027, 60 सेकंड में",
+   "titleEn": "Capricorn: your 2027",
+   "kind": "year",
+   "area": "",
+   "sign": "Capricorn",
+   "lang": "hi",
+   "folder": "a-006-capricorn-2027-hi",
+   "n": "",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b127f5cf7e4c2b6c303bb55",
+     "link": "https://www.instagram.com/reel/DghU0E6o-7b/",
+     "movedFrom": "2026-12-04T02:30:00.000Z"
+    }
+   ]
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-04T13:00:00.000Z",
+   "state": "sent",
+   "title": "तुला राशि: 5 दिसंबर को राहु और केतु राशि बदल रहे हैं",
+   "titleEn": "Libra: Rahu and Ketu change signs on December 5",
+   "kind": "event",
+   "area": "",
+   "sign": "Libra",
+   "lang": "hi",
+   "folder": "f-005-libra-nodes-hi",
+   "n": "",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b127f5f1f7dc009b2e08b56",
+     "link": "https://www.instagram.com/reel/Dghw6VxAgBG/"
+    }
+   ],
+   "notAfter": "2026-12-05T18:29:00.000Z"
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-04T13:00:00.000Z",
+   "state": "sent",
+   "title": "Acuario: Rahu y Ketu cambian de signo el 5 de diciembre",
+   "titleEn": "Aquarius: Rahu and Ketu change signs on December 5",
+   "kind": "event",
+   "area": "",
+   "sign": "Aquarius",
+   "lang": "es",
+   "folder": "f-006-aquarius-nodes-es",
+   "n": "",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b127f64e76b3bcd56c81d94",
+     "link": "https://www.instagram.com/reel/DghxBfkgmFp/"
+    }
+   ],
+   "notAfter": "2026-12-05T22:59:00.000Z"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-04T14:00:00.000Z",
+   "title": "Virgo: your money in 2027",
+   "kind": "area",
+   "area": "money",
+   "sign": "Virgo",
+   "lang": "en",
+   "folder": "a-033-virgo-money-2027",
+   "n": "A33",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b0fbfd1587c7033f5a0c1a2",
+     "link": "https://www.instagram.com/reel/Dgh4CDfieQe/",
+     "movedFrom": "2026-12-03T14:00:00.000Z"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-04T16:00:00.000Z",
+   "state": "sent",
+   "title": "मीन राशि: आपका 2027, 60 सेकंड में",
+   "titleEn": "Pisces: your 2027",
+   "kind": "year",
+   "area": "",
+   "sign": "Pisces",
+   "lang": "hi",
+   "folder": "a-002-pisces-2027-hi",
+   "n": "",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b127f61881f644bb5c9d34b",
+     "link": "https://www.instagram.com/reel/DgiFk35tIpv/"
+    }
+   ]
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-04T17:00:00.000Z",
+   "title": "Leo: 5 things you must do in 2027",
+   "kind": "five",
+   "area": "",
+   "sign": "Leo",
+   "lang": "en",
+   "folder": "i-006-leo-5-things",
+   "n": "I6",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b12ff8231ea7d1e8fc9bebb",
+     "link": "https://www.instagram.com/reel/DgiTAdRBsvm/"
+    },
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b126431bfab66921bcda879"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-04T18:00:00.000Z",
+   "state": "sent",
+   "title": "Libra: Rahu y Ketu cambian de signo el 5 de diciembre",
+   "titleEn": "Libra: Rahu and Ketu change signs on December 5",
+   "kind": "event",
+   "area": "",
+   "sign": "Libra",
+   "lang": "es",
+   "folder": "f-005-libra-nodes-es",
+   "n": "",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b127f65881f644bb5c9d5f4",
+     "link": "https://www.instagram.com/reel/DgiTaCVB2mC/"
+    }
+   ],
+   "notAfter": "2026-12-05T22:59:00.000Z"
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-04T20:30:00.000Z",
+   "state": "sent",
+   "title": "Piscis: tu 2027 en 60 segundos",
+   "titleEn": "Pisces: your 2027",
+   "kind": "year",
+   "area": "",
+   "sign": "Pisces",
+   "lang": "es",
+   "folder": "a-002-pisces-2027-es",
+   "n": "",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b127f67f7e4c2b6c303bf00",
+     "link": "https://www.instagram.com/reel/DgikWA6hadB/"
+    }
+   ]
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-04T22:00:00.000Z",
+   "title": "Capricorn: if work has felt stuck, watch this",
+   "kind": "situation",
+   "area": "",
+   "sign": "Capricorn",
+   "lang": "en",
+   "folder": "k-001-capricorn-stuck-at-work",
+   "n": "K1",
+   "posts": [
+    {
+     "service": "youtube",
+     "status": "sent",
+     "postId": "6b130417d8e0a5f40ba51a70",
+     "link": "https://www.youtube.com/shorts/43x3BEIMjB8"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b13041aff336df634fcd83c",
+     "link": "https://www.instagram.com/reel/DgiupbLzRfa/"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-05T01:00:00.000Z",
+   "title": "Libra: why 2027 is your best year for your career",
+   "kind": "area",
+   "area": "career",
+   "sign": "Libra",
+   "lang": "en",
+   "folder": "a-049-libra-best-year-career",
+   "n": "A49",
+   "posts": [
+    {
+     "service": "youtube",
+     "status": "sent",
+     "postId": "6b12c2d6b8335b08b404edc6",
+     "link": "https://www.youtube.com/shorts/aAprM98iAuM"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b12c2d9b4aacbb2205de30e",
+     "link": "https://www.instagram.com/reel/DgjDOMoB86H/"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-05T01:00:00.000Z",
+   "state": "sent",
+   "title": "Escorpio: tu 2027",
+   "titleEn": "Scorpio: your 2027",
+   "kind": "year",
+   "area": "",
+   "sign": "Scorpio",
+   "lang": "es",
+   "folder": "a-042-scorpio-2027-es",
+   "n": "",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b132467eeb274c85c08ac0f",
+     "link": "https://www.instagram.com/reel/DgjDMULOQ4b/"
+    },
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b13246fe6d8f4e4b9a98968",
+     "link": "https://tiktok.com/@astrolguru/video/7715618452920077601"
+    }
+   ]
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-05T02:30:00.000Z",
+   "state": "failed",
+   "title": "कुंभ राशि: 5 दिसंबर को राहु और केतु राशि बदल रहे हैं",
+   "titleEn": "Aquarius: Rahu and Ketu change signs on December 5",
+   "kind": "event",
+   "area": "",
+   "sign": "Aquarius",
+   "lang": "hi",
+   "folder": "f-006-aquarius-nodes-hi",
+   "n": "",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "failed",
+     "error": "It looks like Buffer has lost authorization to post on your behalf. Please refresh your channel to resume scheduling."
+    }
+   ],
+   "notAfter": "2026-12-05T18:29:00.000Z"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-05T07:00:00.000Z",
+   "title": "Scorpio: the new moon in your sign on December 8",
+   "kind": "event",
+   "area": "",
+   "sign": "Scorpio",
+   "lang": "en",
+   "folder": "f-025-scorpio-new-moon",
+   "n": "F25",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b12d05a22b30324791a387b",
+     "link": "https://www.instagram.com/reel/DgjsbRpOtxw/"
+    }
+   ],
+   "notAfter": "2026-12-09T00:52:00.000Z",
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-05T13:00:00.000Z",
+   "state": "sent",
+   "title": "Capricornio: 5 cosas que debes hacer en 2027",
+   "titleEn": "Capricorn: 5 things you must do in 2027",
+   "kind": "five",
+   "area": "",
+   "sign": "Capricorn",
+   "lang": "es",
+   "folder": "i-002-capricorn-5-things-es",
+   "n": "",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b1324688375ebce2d7fa5b9",
+     "link": "https://www.instagram.com/reel/DgkVxlsiz8v/"
+    },
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b1324706a4ff8487fb48215",
+     "link": "https://tiktok.com/@astrolguru/video/7715804435741412641"
+    }
+   ]
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-05T14:00:00.000Z",
+   "title": "Gemini: your love life in 2027",
+   "kind": "area",
+   "area": "love",
+   "sign": "Gemini",
+   "lang": "en",
+   "folder": "c-019-gemini-love-2027",
+   "n": "A19",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b12b50d08a75e62e937f5e0",
+     "link": "https://www.instagram.com/reel/DgkcrANKBH9/"
+    },
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b0bccdc5e276ead9f090ee4"
+    },
+    {
+     "service": "youtube",
+     "status": "sent",
+     "postId": "6b0bccdd64285fb3376d9212"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-05T17:00:00.000Z",
+   "title": "Aries: 5 things you must do in 2027",
+   "kind": "five",
+   "area": "",
+   "sign": "Aries",
+   "lang": "en",
+   "folder": "i-004-aries-5-things",
+   "n": "I4",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b12d05b27b613328e984736",
+     "link": "https://www.instagram.com/reel/DgkxcVtzyWQ/"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-05T22:00:00.000Z",
+   "title": "Taurus + Virgo: why this couple works",
+   "kind": "pair",
+   "area": "",
+   "sign": "Taurus",
+   "lang": "en",
+   "folder": "l-002-taurus-virgo",
+   "n": "L2",
+   "posts": [
+    {
+     "service": "youtube",
+     "status": "sent",
+     "postId": "6b13b707791eaf0af25df297",
+     "link": "https://www.youtube.com/shorts/HgzIon_kWlQ"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b13b709553e4aa09cf8479c",
+     "link": "https://www.instagram.com/reel/DglTauOhzWX/"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-06T01:00:00.000Z",
+   "title": "Aquarius: why 2027 is your best year for your job",
+   "kind": "year",
+   "area": "",
+   "sign": "Aquarius",
+   "lang": "en",
+   "folder": "a-050-aquarius-best-year-job",
+   "n": "A50",
+   "posts": [
+    {
+     "service": "youtube",
+     "status": "sent",
+     "postId": "6b135dc7440ea314294853a6",
+     "link": "https://www.youtube.com/shorts/absGFYv9EHs"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b135dc8a9e9f3efc0e921b9",
+     "link": "https://www.instagram.com/reel/DgloESqSxP6/"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-06T01:00:00.000Z",
+   "state": "sent",
+   "title": "Cáncer: tu 2027 en 60 segundos",
+   "titleEn": "Cancer: your 2027",
+   "kind": "year",
+   "area": "",
+   "sign": "Cancer",
+   "lang": "es",
+   "folder": "sg-004-cancer-2027-es",
+   "n": "",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b148af21835e1e9e9eeac27",
+     "link": "https://www.instagram.com/reel/Dgln9THTDNR/",
+     "movedFrom": "2026-12-05T18:00:00.000Z"
+    },
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b1324721925655da3c25880",
+     "link": "https://tiktok.com/@astrolguru/video/7715882134673624353",
+     "at": "2026-12-05T18:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-06T07:00:00.000Z",
+   "title": "Pisces: Saturn turns direct on December 10",
+   "kind": "event",
+   "area": "",
+   "sign": "Pisces",
+   "lang": "en",
+   "folder": "f-026-pisces-saturn-direct",
+   "n": "F26",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b13aae2553e4aa09cf2fe5a",
+     "link": "https://www.instagram.com/reel/DgmRQfDhZBo/"
+    }
+   ],
+   "notAfter": "2026-12-11T00:30:00.000Z",
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-06T13:00:00.000Z",
+   "state": "sent",
+   "title": "वृश्चिक राशि: आपका 2027, 60 सेकंड में",
+   "titleEn": "Scorpio: your 2027",
+   "kind": "year",
+   "area": "",
+   "sign": "Scorpio",
+   "lang": "hi",
+   "folder": "a-042-scorpio-2027-hi",
+   "n": "",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b1539e58f3fff7d72e18d18",
+     "link": "https://www.instagram.com/reel/Dgm6fbuJIkV/",
+     "movedFrom": "2026-12-05T07:30:00.000Z"
+    }
+   ]
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-06T13:00:00.000Z",
+   "state": "sent",
+   "title": "Aries: tu 2027 en 60 segundos",
+   "titleEn": "Aries: your 2027",
+   "kind": "year",
+   "area": "",
+   "sign": "Aries",
+   "lang": "es",
+   "folder": "sg-001-aries-2027-es",
+   "n": "",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b148af41835e1e9e9eead97",
+     "link": "https://www.instagram.com/reel/Dgm6iQthkff/"
+    },
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b1478508f3fff7d728941f1",
+     "link": "https://tiktok.com/@astrolguru/video/7716175510413249825"
+    }
+   ]
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-06T14:00:00.000Z",
+   "title": "Scorpio: your love life in 2027",
+   "kind": "area",
+   "area": "love",
+   "sign": "Scorpio",
+   "lang": "en",
+   "folder": "a-013-scorpio-love-2027",
+   "n": "A13",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b0fbfd39d8ac2ded16ca234",
+     "link": "https://www.instagram.com/reel/DgnBxnJBewW/",
+     "movedFrom": "2026-12-04T14:00:00.000Z"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-06T16:00:00.000Z",
+   "state": "sent",
+   "title": "मेष राशि: आपका 2027, 60 सेकंड में",
+   "titleEn": "Aries: your 2027",
+   "kind": "year",
+   "area": "",
+   "sign": "Aries",
+   "lang": "hi",
+   "folder": "sg-001-aries-2027-hi",
+   "n": "",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b1539e66f7991d6c5368b50",
+     "link": "https://www.instagram.com/reel/DgnPFbyybYA/",
+     "movedFrom": "2026-12-06T13:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-06T17:00:00.000Z",
+   "title": "Gemini: 5 things you must do in 2027",
+   "kind": "five",
+   "area": "",
+   "sign": "Gemini",
+   "lang": "en",
+   "folder": "i-007-gemini-5-things",
+   "n": "I7",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b140679f3705dcc30dee45d",
+     "link": "https://www.instagram.com/reel/DgnWOKvsVgC/"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-06T18:00:00.000Z",
+   "state": "sent",
+   "title": "Piscis: 5 cosas que debes hacer en 2027",
+   "titleEn": "Pisces: 5 things you must do in 2027",
+   "kind": "five",
+   "area": "",
+   "sign": "Pisces",
+   "lang": "es",
+   "folder": "i-001-pisces-5-things-es",
+   "n": "",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b148af56f7991d6c5e91596",
+     "link": "https://www.instagram.com/reel/Dgnc8oGhBy5/"
+    },
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b15864db623788d98b4047f",
+     "link": "https://tiktok.com/@astrolguru_spain/video/7716252557965823271"
+    }
+   ]
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-06T20:30:00.000Z",
+   "state": "sent",
+   "title": "Géminis: tu 2027 en 60 segundos",
+   "titleEn": "Gemini: your 2027",
+   "kind": "year",
+   "area": "",
+   "sign": "Gemini",
+   "lang": "es",
+   "folder": "sg-003-gemini-2027-es",
+   "n": "",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b148af6b4760ec00e1e17a0",
+     "link": "https://www.instagram.com/reel/Dgnt4cNCiB1/"
+    },
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b15864f584d9bf481d3e548",
+     "link": "https://tiktok.com/@astrolguru_spain/video/7716291113090305313"
+    }
+   ]
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-06T22:00:00.000Z",
+   "title": "Leo: if your relationship has felt confusing, watch this",
+   "kind": "situation",
+   "area": "",
+   "sign": "Leo",
+   "lang": "en",
+   "folder": "k-002-leo-relationship-confusing",
+   "n": "K2",
+   "posts": [
+    {
+     "service": "youtube",
+     "status": "sent",
+     "postId": "6b150789b4760ec00e5380a2",
+     "link": "https://www.youtube.com/shorts/CIb7_NgTDTE"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b15078bb4760ec00e5381fd",
+     "link": "https://www.instagram.com/reel/Dgn4OduqYyg/"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-07T01:00:00.000Z",
+   "title": "Capricorn: why 2027 can be your best year",
+   "kind": "year",
+   "area": "",
+   "sign": "Capricorn",
+   "lang": "en",
+   "folder": "a-051-capricorn-best-year-marriage",
+   "n": "A51",
+   "posts": [
+    {
+     "service": "youtube",
+     "status": "sent",
+     "postId": "6b14af31917a597feb73283c",
+     "link": "https://www.youtube.com/shorts/ueeQTgxwG3k"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b14af331835e1e9e9ffaf60",
+     "link": "https://www.instagram.com/reel/DgoM0VsBzLN/"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-07T01:00:00.000Z",
+   "state": "sent",
+   "title": "Libra: tu 2027 en 60 segundos",
+   "titleEn": "Libra: your 2027",
+   "kind": "year",
+   "area": "",
+   "sign": "Libra",
+   "lang": "es",
+   "folder": "a-012-libra-2027-es",
+   "n": "",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b148af71835e1e9e9eeae51",
+     "link": "https://www.instagram.com/reel/DgoM7bwKFdW/"
+    },
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b15865153f3e69d92c7757f",
+     "link": "https://tiktok.com/@astrolguru_spain/video/7716360700603518247"
+    }
+   ]
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-07T02:30:00.000Z",
+   "state": "sent",
+   "title": "मीन राशि: 2027 में 5 काम जो आपको ज़रूर करने हैं",
+   "titleEn": "Pisces: 5 things you must do in 2027",
+   "kind": "five",
+   "area": "",
+   "sign": "Pisces",
+   "lang": "hi",
+   "folder": "i-001-pisces-5-things-hi",
+   "n": "",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b1539e7b4760ec00e6be87a",
+     "link": "https://www.instagram.com/reel/DgoXCg0B8ht/",
+     "movedFrom": "2026-12-06T16:00:00.000Z"
+    },
+    {
+     "service": "facebook",
+     "status": "sent",
+     "postId": "6b15ae6553f3e69d92df68fe",
+     "link": "https://www.facebook.com/reel/996841706455237/"
+    }
+   ]
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-07T07:30:00.000Z",
+   "state": "sent",
+   "title": "मिथुन राशि: आपका 2027, 60 सेकंड में",
+   "titleEn": "Gemini: your 2027",
+   "kind": "year",
+   "area": "",
+   "sign": "Gemini",
+   "lang": "hi",
+   "folder": "sg-003-gemini-2027-hi",
+   "n": "",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b1539e9917a597febafe6be",
+     "link": "https://www.instagram.com/reel/Dgo5ZPNPt5K/",
+     "movedFrom": "2026-12-07T02:30:00.000Z"
+    },
+    {
+     "service": "facebook",
+     "status": "sent",
+     "postId": "6b15ae670b3f568c37ced377",
+     "link": "https://www.facebook.com/reel/1527931612544369/"
+    }
+   ]
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-07T10:45:00Z",
+   "title": "Sagittarius: Rahu and Ketu just changed signs",
+   "kind": "event",
+   "area": "",
+   "sign": "Sagittarius",
+   "lang": "en",
+   "folder": "f-011-sagittarius-nodes",
+   "n": "F11",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b16857bf1d9b08dfa0f94cc",
+     "link": "https://www.instagram.com/reel/DgpPr6hvEcw/"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-07T13:00:00.000Z",
+   "state": "sent",
+   "title": "तुला राशि: आपका 2027, 60 सेकंड में",
+   "titleEn": "Libra: your 2027",
+   "kind": "year",
+   "area": "",
+   "sign": "Libra",
+   "lang": "hi",
+   "folder": "a-012-libra-2027-hi",
+   "n": "",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b1539ea6f7991d6c5368cbf",
+     "link": "https://www.instagram.com/reel/DgpfiAHOsvv/",
+     "movedFrom": "2026-12-07T07:30:00.000Z"
+    },
+    {
+     "service": "facebook",
+     "status": "sent",
+     "postId": "6b15ae6953f3e69d92df6a24",
+     "link": "https://www.facebook.com/reel/1526907945968591/"
+    }
+   ]
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-07T13:00:00.000Z",
+   "state": "sent",
+   "title": "Acuario: tu 2027 en 60 segundos",
+   "titleEn": "Aquarius: your 2027",
+   "kind": "year",
+   "area": "",
+   "sign": "Aquarius",
+   "lang": "es",
+   "folder": "a-008-aquarius-2027-es",
+   "n": "",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b1539ed6f7991d6c5368d51",
+     "link": "https://www.instagram.com/reel/DgpfkELvsKt/",
+     "movedFrom": "2026-12-05T20:30:00.000Z"
+    },
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b1324736a4ff8487fb488bf",
+     "link": "https://tiktok.com/@astrolguru/video/7715920129380453665",
+     "at": "2026-12-05T20:30:00.000Z"
+    }
+   ]
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-07T14:00:00.000Z",
+   "title": "Born on the 3rd, 12th, 21st or 30th? Your 2027",
+   "kind": "birth",
+   "area": "",
+   "sign": null,
+   "lang": "en",
+   "folder": "j-004-born-3-12-21-30",
+   "n": "J4",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b1557fa917a597febc0288e",
+     "link": "https://www.instagram.com/reel/DgpmYVcybwg/"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-07T14:00:00.000Z",
+   "state": "sent",
+   "title": "3, 12, 21 या 30 तारीख को जन्मे हैं? आपका 2027",
+   "titleEn": "Born on the 3rd, 12th, 21st or 30th? Your 2027",
+   "kind": "birth",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "folder": "j-004-born-3-12-21-30-hi",
+   "n": "J4",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b1577814fccdeeaa8885cd7",
+     "link": "https://www.instagram.com/reel/DgpmcLZCRoP/"
+    },
+    {
+     "service": "facebook",
+     "status": "sent",
+     "postId": "6b15ae6b53f3e69d92df6b97",
+     "link": "https://www.facebook.com/reel/1685996952999335/"
+    }
+   ]
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-07T14:00:00.000Z",
+   "state": "sent",
+   "title": "¿Naciste el 3, 12, 21 o 30? Tu 2027",
+   "titleEn": "Born on the 3rd, 12th, 21st or 30th? Your 2027",
+   "kind": "birth",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "folder": "j-004-born-3-12-21-30-es",
+   "n": "J4",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b15caec5a62e4e01aeb4f6d",
+     "link": "https://www.instagram.com/reel/DgpmO7jgLug/"
+    },
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b16a230fbe82883f884a905",
+     "link": "https://tiktok.com/@astrolguru/video/7716561783032532263"
+    }
+   ]
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-07T16:00:00.000Z",
+   "state": "sent",
+   "title": "मकर राशि: 2027 में 5 काम जो आपको ज़रूर करने हैं",
+   "titleEn": "Capricorn: 5 things you must do in 2027",
+   "kind": "five",
+   "area": "",
+   "sign": "Capricorn",
+   "lang": "hi",
+   "folder": "i-002-capricorn-5-things-hi",
+   "n": "",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b1539ec917a597febafe777",
+     "link": "https://www.instagram.com/reel/Dgp0P3ZqRWT/",
+     "movedFrom": "2026-12-05T13:00:00.000Z"
+    },
+    {
+     "service": "facebook",
+     "status": "sent",
+     "postId": "6b15ae6d584d9bf481ebc95f",
+     "link": "https://www.facebook.com/reel/2271985383742736/"
+    }
+   ]
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-07T17:00:00.000Z",
+   "title": "Libra: 5 things you must do in 2027",
+   "kind": "five",
+   "area": "",
+   "sign": "Libra",
+   "lang": "en",
+   "folder": "i-008-libra-5-things",
+   "n": "I8",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b1557fc8f3fff7d72f18284",
+     "link": "https://www.instagram.com/reel/Dgp7R-3Rldy/"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-07T18:00:00.000Z",
+   "state": "sent",
+   "title": "Sagitario: tu 2027 en 60 segundos",
+   "titleEn": "Sagittarius: your 2027",
+   "kind": "year",
+   "area": "",
+   "sign": "Sagittarius",
+   "lang": "es",
+   "folder": "a-011-sagittarius-2027-es",
+   "n": "",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b15caed16ab0e50caabb481",
+     "link": "https://www.instagram.com/reel/DgqB8BRBq5p/"
+    },
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b16a2338263a50bd96b6293",
+     "link": "https://tiktok.com/@astrolguru/video/7716624120909237543"
+    }
+   ]
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-07T20:30:00.000Z",
+   "state": "sent",
+   "title": "Leo: tu 2027 en 60 segundos",
+   "titleEn": "Leo: your 2027",
+   "kind": "year",
+   "area": "",
+   "sign": "Leo",
+   "lang": "es",
+   "folder": "a-003-leo-2027-es",
+   "n": "",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b15caee16ab0e50caabb4c5",
+     "link": "https://www.instagram.com/reel/DgqSuQah3OP/"
+    },
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b16a235fbe82883f884ad21",
+     "link": "https://tiktok.com/@astrolguru/video/7716662390581923105"
+    }
+   ]
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-07T22:00:00.000Z",
+   "title": "Why is Cancer a crab? The myth",
+   "kind": "myth",
+   "area": "",
+   "sign": "Cancer",
+   "lang": "en",
+   "folder": "myth-001-cancer",
+   "n": "M1",
+   "posts": [
+    {
+     "service": "youtube",
+     "status": "sent",
+     "postId": "6b17133c8fa1139c5ddced7c",
+     "link": "https://www.youtube.com/shorts/Fd2TvWqZEYY",
+     "movedFrom": "2026-12-10T22:00:00.000Z"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b171341481f4fcfe5b578b4",
+     "link": "https://www.instagram.com/reel/DgqdG85KNhJ/",
+     "movedFrom": "2026-12-10T22:00:00.000Z"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-07T22:55:00.000Z",
+   "title": "Why is Cancer a crab? The myth",
+   "kind": "myth",
+   "area": "",
+   "sign": "Cancer",
+   "lang": "en",
+   "folder": "myth-001-cancer",
+   "n": "M1",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b1738c1ed2dd96a9064a837",
+     "link": "https://www.instagram.com/reel/DgqjQbDRKGy/",
+     "movedFrom": "2026-12-10T22:00:00.000Z"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-08T01:00:00.000Z",
+   "title": "Pisces: why 2027 can be your best year",
+   "kind": "area",
+   "area": "love",
+   "sign": "Pisces",
+   "lang": "en",
+   "folder": "a-052-pisces-best-year-love",
+   "n": "A52",
+   "posts": [
+    {
+     "service": "youtube",
+     "status": "sent",
+     "postId": "6b1600bfe64ea5ccb4fa0cfc",
+     "link": "https://www.youtube.com/shorts/GxrubN2HMc4"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b1600c016d4a81b5a064805",
+     "link": "https://www.instagram.com/reel/DgqxuvhSj_E/"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-08T01:00:00.000Z",
+   "state": "sent",
+   "title": "Cáncer: tu vida amorosa en 2027",
+   "titleEn": "Cancer: your love life in 2027",
+   "kind": "area",
+   "area": "love",
+   "sign": "Cancer",
+   "lang": "es",
+   "folder": "a-017-cancer-love-2027-es",
+   "n": "",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b15caef16ab0e50caabb51b",
+     "link": "https://www.instagram.com/reel/Dgqxx9VBFPa/"
+    },
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b16a236fbe82883f884af04",
+     "link": "https://tiktok.com/@astrolguru/video/7716731927499230503"
+    }
+   ]
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-08T02:30:00.000Z",
+   "state": "sent",
+   "title": "कर्क राशि: आपका 2027, 60 सेकंड में",
+   "titleEn": "Cancer: your 2027",
+   "kind": "year",
+   "area": "",
+   "sign": "Cancer",
+   "lang": "hi",
+   "folder": "sg-004-cancer-2027-hi",
+   "n": "",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b15caebe86a979a5a5c60bc",
+     "link": "https://www.instagram.com/reel/Dgq7_O6hFZ1/",
+     "movedFrom": "2026-12-05T16:00:00.000Z"
+    },
+    {
+     "service": "facebook",
+     "status": "sent",
+     "postId": "6b15caf037b636f583f95d91",
+     "link": "https://www.facebook.com/reel/41616707837928687/"
+    }
+   ]
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-08T07:00:00.000Z",
+   "title": "Virgo: Saturn turns direct on December 10",
+   "kind": "event",
+   "area": "",
+   "sign": "Virgo",
+   "lang": "en",
+   "folder": "f-029-virgo-saturn-direct",
+   "n": "F29",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b1717d9505fea9165573b39",
+     "link": "https://www.instagram.com/reel/Dgra4rKu6r9/",
+     "movedFrom": "2026-12-09T07:00:00.000Z"
+    }
+   ],
+   "notAfter": "2026-12-10T00:00:00.000Z",
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-08T07:30:00.000Z",
+   "state": "sent",
+   "title": "कुंभ राशि: आपका 2027, 60 सेकंड में",
+   "titleEn": "Aquarius: your 2027",
+   "kind": "year",
+   "area": "",
+   "sign": "Aquarius",
+   "lang": "hi",
+   "folder": "a-008-aquarius-2027-hi",
+   "n": "",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b164e2866486dea50a7069c",
+     "link": "https://www.instagram.com/reel/DgreSqYhs0Q/",
+     "movedFrom": "2026-12-06T02:30:00.000Z"
+    },
+    {
+     "service": "facebook",
+     "status": "sent",
+     "postId": "6b164e2966486dea50a706dd",
+     "link": "https://www.facebook.com/reel/1917354593017651/"
+    }
+   ]
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-08T13:00:00.000Z",
+   "state": "sent",
+   "title": "धनु राशि: आपका 2027, 60 सेकंड में",
+   "titleEn": "Sagittarius: your 2027",
+   "kind": "year",
+   "area": "",
+   "sign": "Sagittarius",
+   "lang": "hi",
+   "folder": "a-011-sagittarius-2027-hi",
+   "n": "",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b165b29171fd13e2f751329",
+     "link": "https://www.instagram.com/reel/DgsEYkLMfJ5/"
+    },
+    {
+     "service": "facebook",
+     "status": "sent",
+     "postId": "6b165b2b66486dea50ae06d9",
+     "link": "https://www.facebook.com/reel/1874481747220563/"
+    }
+   ]
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-08T13:00:00.000Z",
+   "state": "sent",
+   "title": "Mahadasha de Rahu: los 18 años con mala fama",
+   "titleEn": "In Rahu mahadasha? Breathe",
+   "kind": "topic",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "folder": "ag-005-rahu-mahadasha-es",
+   "n": "",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b165b2a34ef1bbed709ad3d",
+     "link": "https://www.instagram.com/reel/DgsEV8mhRHY/"
+    },
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b16a238fbe82883f884b038",
+     "link": "https://tiktok.com/@astrolguru/video/7716918165619363105"
+    }
+   ]
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-08T14:00:00.000Z",
+   "title": "What Moon sign must Harry Potter be?",
+   "kind": "character",
+   "area": "",
+   "sign": null,
+   "lang": "en",
+   "folder": "fc-001-harry-potter",
+   "n": "FC1",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b17c49b6e225e329e0b5b44",
+     "link": "https://www.instagram.com/reel/DgsLCPhgZr2/",
+     "movedFrom": "2026-12-09T14:00:00.000Z"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-08T16:00:00.000Z",
+   "state": "sent",
+   "title": "सिंह राशि: आपका 2027, 60 सेकंड में",
+   "titleEn": "Leo: your 2027",
+   "kind": "year",
+   "area": "",
+   "sign": "Leo",
+   "lang": "hi",
+   "folder": "a-003-leo-2027-hi",
+   "n": "",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b1685813697a9e66e164b05",
+     "link": "https://www.instagram.com/reel/DgsZF1ww3xJ/"
+    },
+    {
+     "service": "facebook",
+     "status": "sent",
+     "postId": "6b1685836a04f8c9505a1a6a",
+     "link": "https://www.facebook.com/reel/1677325934038836/"
+    }
+   ]
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-08T17:00:00.000Z",
+   "title": "Taurus: 5 things you must do in 2027",
+   "kind": "five",
+   "area": "",
+   "sign": "Taurus",
+   "lang": "en",
+   "folder": "i-009-taurus-5-things",
+   "n": "I9",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b16a22a4d9e3a0d21864766",
+     "link": "https://www.instagram.com/reel/DgsgNiwh-yf/"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-08T18:00:00.000Z",
+   "state": "waiting",
+   "title": "Tauro: tu 2027 en 60 segundos",
+   "titleEn": "Taurus: your 2027",
+   "kind": "year",
+   "area": "",
+   "sign": "Taurus",
+   "lang": "es",
+   "folder": "sg-002-taurus-2027-es",
+   "n": "",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "waiting",
+     "error": "Uh-oh. It looks like this post is stuck processing. Retrying the post should work. If you still run into troubles, get in touch!"
+    },
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b171a1148e0166de66d68fa",
+     "link": "https://tiktok.com/@astrolguru/video/7716995671286500647"
+    }
+   ]
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-08T20:30:00.000Z",
+   "state": "sent",
+   "title": "Virgo: tu 2027 en 60 segundos",
+   "titleEn": "Virgo: your 2027",
+   "kind": "year",
+   "area": "",
+   "sign": "Virgo",
+   "lang": "es",
+   "folder": "a-009-virgo-2027-es",
+   "n": "",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b171a0c48e0166de66d667d",
+     "link": "https://www.instagram.com/reel/Dgs3hOaKxNh/"
+    },
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b171a12505fea916558797a",
+     "link": "https://tiktok.com/@astrolguru/video/7717033479019580711"
+    }
+   ]
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-08T22:00:00.000Z",
+   "title": "Rahu and Ketu: the demon who drank the nectar",
+   "kind": "myth",
+   "area": "",
+   "sign": null,
+   "lang": "en",
+   "folder": "myth-002-rahu-ketu",
+   "n": "M2",
+   "posts": [
+    {
+     "service": "youtube",
+     "status": "sent",
+     "postId": "6b17ab6894f7f1d40f7b81f4",
+     "link": "https://www.youtube.com/shorts/nIblXZGWN7g"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b17ab69e9a01f6c1cab8293",
+     "link": "https://www.instagram.com/reel/DgtB9KjBEof/"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-09T01:00:00.000Z",
+   "title": "Capricorn: why 2027 will be better than your 2026",
+   "kind": "better",
+   "area": "",
+   "sign": "Capricorn",
+   "lang": "en",
+   "folder": "y-001-capricorn-2027-better",
+   "n": "Y1",
+   "posts": [
+    {
+     "service": "youtube",
+     "status": "sent",
+     "postId": "6b17d7c83faee62906b8f5a3",
+     "link": "https://www.youtube.com/shorts/xjGjn6IQOCc"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b17d7c94f35e057210ca17c",
+     "link": "https://www.instagram.com/reel/DgtWiJiMg8C/"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-09T01:00:00.000Z",
+   "state": "sent",
+   "title": "Capricornio: por qué 2027 puede ser tu mejor año",
+   "titleEn": "Capricorn: why 2027 can be your best year",
+   "kind": "year",
+   "area": "",
+   "sign": "Capricorn",
+   "lang": "es",
+   "folder": "a-051-capricorn-best-year-marriage-es",
+   "n": "A51",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b171a0d48e0166de66d6742",
+     "link": "https://www.instagram.com/reel/DgtWuKZpV03/"
+    },
+    {
+     "service": "tiktok",
+     "status": "sent",
+     "postId": "6b171a13b29674f3b7ac4218",
+     "link": "https://tiktok.com/@astrolguru/video/7717103438772849959"
+    }
+   ]
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-09T02:30:00.000Z",
+   "state": "sent",
+   "title": "कर्क राशि: 2027 में आपकी लव लाइफ़",
+   "titleEn": "Cancer: your love life in 2027",
+   "kind": "area",
+   "area": "love",
+   "sign": "Cancer",
+   "lang": "hi",
+   "folder": "a-017-cancer-love-2027-hi",
+   "n": "",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b1717ddf7feee742bc7df62",
+     "link": "https://www.instagram.com/reel/DgtgtvKhp3q/"
+    },
+    {
+     "service": "facebook",
+     "status": "sent",
+     "postId": "6b1717dfe12f9c771310829c",
+     "link": "https://www.facebook.com/reel/1185790370643333/"
+    }
+   ]
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-09T07:00:00.000Z",
+   "title": "Scorpio: Rahu and Ketu just changed signs",
+   "kind": "event",
+   "area": "",
+   "sign": "Scorpio",
+   "lang": "en",
+   "folder": "f-008-scorpio-nodes",
+   "n": "F8",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b17ab6b94f7f1d40f7b848f",
+     "link": "https://www.instagram.com/reel/Dgt_xEsgJgU/"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-09T07:30:00.000Z",
+   "state": "queued",
+   "title": "राहु महादशा: वो 18 साल जिनसे सब डरते हैं",
+   "titleEn": "In Rahu mahadasha? Breathe",
+   "kind": "topic",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "folder": "ag-005-rahu-mahadasha-hi",
+   "n": "",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "queued",
+     "postId": "6b179f7bee2d0d488217c8e9"
+    },
+    {
+     "service": "facebook",
+     "status": "queued",
+     "postId": "6b179f7ceec48920d0eee4b7"
+    }
+   ]
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-09T13:00:00.000Z",
+   "state": "queued",
+   "title": "कन्या राशि: 10 दिसंबर को शनि मार्गी हो रहे हैं",
+   "titleEn": "Virgo: Saturn turns direct on December 10",
+   "kind": "event",
+   "area": "",
+   "sign": "Virgo",
+   "lang": "hi",
+   "folder": "f-029-virgo-saturn-direct-hi",
+   "n": "F29",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "queued",
+     "postId": "6b17c49f6e225e329e0b5e52"
+    },
+    {
+     "service": "facebook",
+     "status": "queued",
+     "postId": "6b17c4a0a8422f2166cfc3f8"
+    }
+   ],
+   "notAfter": "2026-12-10T00:00:00.000Z"
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-09T13:00:00.000Z",
+   "state": "queued",
+   "title": "Libra: 5 cosas que debes hacer en 2027",
+   "titleEn": "Libra: 5 things you must do in 2027",
+   "kind": "five",
+   "area": "",
+   "sign": "Libra",
+   "lang": "es",
+   "folder": "i-008-libra-5-things-es",
+   "n": "I8",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "queued",
+     "postId": "6b186f28c50cfc3bc3b814b2"
+    },
+    {
+     "service": "tiktok",
+     "status": "queued",
+     "postId": "6b186f2fc50cfc3bc3b81a4b"
+    }
+   ]
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-09T14:00:00.000Z",
+   "title": "Cancer: your career in 2027",
+   "kind": "area",
+   "area": "career",
+   "sign": "Cancer",
+   "lang": "en",
+   "folder": "a-029-cancer-career-2027",
+   "n": "A29",
+   "posts": [
+    {
+     "service": "youtube",
+     "status": "sent",
+     "postId": "6b18fbe73b428e50b4ff4fb3"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b18fbea638e076e19a5b861"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-09T16:00:00.000Z",
+   "state": "queued",
+   "title": "वृषभ राशि: आपका 2027, 60 सेकंड में",
+   "titleEn": "Taurus: your 2027",
+   "kind": "year",
+   "area": "",
+   "sign": "Taurus",
+   "lang": "hi",
+   "folder": "sg-002-taurus-2027-hi",
+   "n": "",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "queued",
+     "postId": "6b17d7cdda1cd13e109c68fb"
+    },
+    {
+     "service": "facebook",
+     "status": "queued",
+     "postId": "6b17d7cf3faee62906b8f915"
+    }
+   ]
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-09T17:00:00.000Z",
+   "title": "Sagittarius: 5 things you must do in 2027",
+   "kind": "five",
+   "area": "",
+   "sign": "Sagittarius",
+   "lang": "en",
+   "folder": "i-010-sagittarius-5-things",
+   "n": "I10",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b184f5292559be292910428",
+     "link": "https://www.instagram.com/reel/DgvFBZoRcPa/"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-09T18:00:00.000Z",
+   "state": "queued",
+   "title": "Piscis: por qué 2027 puede ser tu mejor año",
+   "titleEn": "Pisces: why 2027 can be your best year",
+   "kind": "area",
+   "area": "love",
+   "sign": "Pisces",
+   "lang": "es",
+   "folder": "a-052-pisces-best-year-love-es",
+   "n": "A52",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "queued",
+     "postId": "6b186f29f9df6c0f0aa3b004"
+    },
+    {
+     "service": "tiktok",
+     "status": "queued",
+     "postId": "6b186f31afcfe904d1bd0f76"
+    }
+   ]
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-09T20:30:00.000Z",
+   "state": "queued",
+   "title": "Virgo: Saturno vuelve a avanzar el 10 de diciembre",
+   "titleEn": "Virgo: Saturn turns direct on December 10",
+   "kind": "event",
+   "area": "",
+   "sign": "Virgo",
+   "lang": "es",
+   "folder": "f-029-virgo-saturn-direct-es",
+   "n": "F29",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "queued",
+     "postId": "6b1826f513bd728cbdaffeea"
+    },
+    {
+     "service": "tiktok",
+     "status": "queued",
+     "postId": "6b1826fa9ef40ffa32b9af00"
+    }
+   ],
+   "notAfter": "2026-12-10T00:00:00.000Z"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-09T22:00:00.000Z",
+   "title": "Why is Leo a lion? The myth",
+   "kind": "myth",
+   "area": "",
+   "sign": "Leo",
+   "lang": "en",
+   "folder": "myth-003-leo",
+   "n": "M3",
+   "posts": [
+    {
+     "service": "youtube",
+     "status": "sent",
+     "postId": "6b18fbe8485da12a24fcf7b1",
+     "link": "https://www.youtube.com/shorts/Gs0oDUaxZqU"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b18fbec22af886300ea630a",
+     "link": "https://www.instagram.com/reel/Dgvmvr4hzU0/"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-10T01:00:00.000Z",
+   "title": "Pisces: 4 reasons 2027 will be better than your 2026",
+   "kind": "better",
+   "area": "",
+   "sign": "Pisces",
+   "lang": "en",
+   "folder": "y-002-pisces-2027-better",
+   "n": "Y2",
+   "posts": [
+    {
+     "service": "youtube",
+     "status": "sent",
+     "postId": "6b18fbe922af886300ea628b",
+     "link": "https://www.youtube.com/shorts/HU0w8iHz-bQ"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b1941e0374725a8ef29e416",
+     "link": "https://www.instagram.com/reel/Dgv7UcKIcVO/"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-10T01:00:00.000Z",
+   "state": "queued",
+   "title": "Sagitario: tu dinero en 2027",
+   "titleEn": "Sagittarius: your money in 2027",
+   "kind": "area",
+   "area": "money",
+   "sign": "Sagittarius",
+   "lang": "es",
+   "folder": "a-035-sagittarius-money-2027-es",
+   "n": "A35",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "queued",
+     "postId": "6b186f2af9df6c0f0aa3b044"
+    },
+    {
+     "service": "tiktok",
+     "status": "queued",
+     "postId": "6b186f32e675fd7b1e5668c5"
+    }
+   ]
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-10T02:30:00.000Z",
+   "state": "queued",
+   "title": "मकर राशि: 2027 आपका सबसे अच्छा साल क्यों हो सकता है",
+   "titleEn": "Capricorn: why 2027 can be your best year",
+   "kind": "year",
+   "area": "",
+   "sign": "Capricorn",
+   "lang": "hi",
+   "folder": "a-051-capricorn-best-year-marriage-hi",
+   "n": "A51",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "queued",
+     "postId": "6b186f26afcfe904d1bd0c5e"
+    },
+    {
+     "service": "facebook",
+     "status": "queued",
+     "postId": "6b186f2bf9df6c0f0aa3b0ad"
+    }
+   ]
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-10T03:00:00.000Z",
+   "title": "Start here: your sign is shared by millions. Your chart isn't.",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "en",
+   "folder": "s-001-start-here",
+   "n": "",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b19b31a533368ab7353ca69",
+     "link": "https://www.instagram.com/reel/DgwI4Afy7B5/"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-10T04:00:00.000Z",
+   "title": "Cancer: your career in 2027",
+   "kind": "area",
+   "area": "career",
+   "sign": "Cancer",
+   "lang": "en",
+   "folder": "a-029-cancer-career-2027",
+   "n": "A29",
+   "posts": [
+    {
+     "service": "youtube",
+     "status": "sent",
+     "postId": "6b18fbe73b428e50b4ff4fb3",
+     "link": "https://www.youtube.com/shorts/BZidvZRfgyQ",
+     "movedFrom": "2026-12-09T14:00:00.000Z"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b18fbea638e076e19a5b861",
+     "link": "https://www.instagram.com/reel/DgwPx3qAsan/",
+     "movedFrom": "2026-12-09T14:00:00.000Z"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-10T07:00:00.000Z",
+   "title": "Aquarius: Jupiter turns retrograde on December 12",
+   "kind": "event",
+   "area": "",
+   "sign": "Aquarius",
+   "lang": "en",
+   "folder": "f-031-aquarius-jupiter-retro",
+   "n": "F31",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b1941e2374725a8ef29e545",
+     "link": "https://www.instagram.com/reel/DgwkdEGBRFe/"
+    }
+   ],
+   "notAfter": "2026-12-13T00:30:00Z",
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-10T07:30:00.000Z",
+   "state": "queued",
+   "title": "तुला राशि: 2027 में 5 काम जो आपको ज़रूर करने हैं",
+   "titleEn": "Libra: 5 things you must do in 2027",
+   "kind": "five",
+   "area": "",
+   "sign": "Libra",
+   "lang": "hi",
+   "folder": "i-008-libra-5-things-hi",
+   "n": "I8",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "queued",
+     "postId": "6b18f0f7e1411cd08781ce60"
+    },
+    {
+     "service": "facebook",
+     "status": "queued",
+     "postId": "6b18f0f99deff8d778f34fb3"
+    }
+   ]
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-10T13:00:00.000Z",
+   "state": "waiting",
+   "title": "कन्या राशि: आपका 2027, 60 सेकंड में",
+   "titleEn": "Virgo: your 2027",
+   "kind": "year",
+   "area": "",
+   "sign": "Virgo",
+   "lang": "hi",
+   "folder": "a-009-virgo-2027-hi",
+   "n": "",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "waiting"
+    },
+    {
+     "service": "facebook",
+     "status": "waiting"
+    }
+   ]
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-10T13:00:00.000Z",
+   "state": "waiting",
+   "title": "Tauro: 5 cosas que debes hacer en 2027",
+   "titleEn": "Taurus: 5 things you must do in 2027",
+   "kind": "five",
+   "area": "",
+   "sign": "Taurus",
+   "lang": "es",
+   "folder": "i-009-taurus-5-things-es",
+   "n": "I9",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "waiting"
+    },
+    {
+     "service": "tiktok",
+     "status": "waiting"
+    }
+   ]
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-10T16:00:00.000Z",
+   "state": "waiting",
+   "title": "मीन राशि: 2027 आपका सबसे अच्छा साल क्यों हो सकता है",
+   "titleEn": "Pisces: why 2027 can be your best year",
+   "kind": "area",
+   "area": "love",
+   "sign": "Pisces",
+   "lang": "hi",
+   "folder": "a-052-pisces-best-year-love-hi",
+   "n": "A52",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "waiting"
+    },
+    {
+     "service": "facebook",
+     "status": "waiting"
+    }
+   ]
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-10T17:00:00.000Z",
+   "title": "Virgo: 5 things you must do in 2027",
+   "kind": "five",
+   "area": "",
+   "sign": "Virgo",
+   "lang": "en",
+   "folder": "i-011-virgo-5-things",
+   "n": "I11",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b1a4f42c0e3979f17cf3d2e",
+     "link": "https://www.instagram.com/reel/DgxpUnjR8fc/"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-10T22:00:00.000Z",
+   "title": "Chandra and his 27 wives: why the Moon wanes",
+   "kind": "myth",
+   "area": "",
+   "sign": null,
+   "lang": "en",
+   "folder": "myth-004-chandra-moon",
+   "n": "M4",
+   "posts": [
+    {
+     "service": "youtube",
+     "status": "sent",
+     "postId": "6b1a4f3edaef79825d83c850",
+     "link": "https://www.youtube.com/shorts/tobK_PbirPA"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b1a4f44ea9a707d394c956e",
+     "link": "https://www.instagram.com/reel/DgyLjELBTs0/"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-11T01:00:00.000Z",
+   "title": "Scorpio: 4 reasons 2027 will be better than your 2026",
+   "kind": "better",
+   "area": "",
+   "sign": "Scorpio",
+   "lang": "en",
+   "folder": "y-003-scorpio-2027-better",
+   "n": "Y3",
+   "posts": [
+    {
+     "service": "youtube",
+     "status": "sent",
+     "postId": "6b1a4f40eaf8fcd7acade3f2",
+     "link": "https://www.youtube.com/shorts/whpb5jRa3fU"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b1a4f45563a660e27a3469a",
+     "link": "https://www.instagram.com/reel/DgygEzOQGyw/"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-11T02:30:00.000Z",
+   "state": "waiting",
+   "title": "धनु राशि: 2027 में आपका पैसा",
+   "titleEn": "Sagittarius: your money in 2027",
+   "kind": "area",
+   "area": "money",
+   "sign": "Sagittarius",
+   "lang": "hi",
+   "folder": "a-035-sagittarius-money-2027-hi",
+   "n": "A35",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "waiting"
+    },
+    {
+     "service": "facebook",
+     "status": "waiting"
+    }
+   ]
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-11T03:00:00.000Z",
+   "title": "New to Vedic astrology? Your birth chart and your 3 signs",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "en",
+   "folder": "edu-001-three-signs",
+   "n": "",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b19f52fc48a849739682fc9",
+     "link": "https://www.instagram.com/reel/DgytyjchD3y/"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-11T04:00:00.000Z",
+   "title": "Gemini + Libra: 5 reasons this couple works",
+   "kind": "pair",
+   "area": "",
+   "sign": "Gemini+Libra",
+   "lang": "en",
+   "folder": "l-006-gemini-libra",
+   "n": "L6",
+   "posts": [
+    {
+     "service": "youtube",
+     "status": "sent",
+     "postId": "6b1a4f41563a660e27a345a3",
+     "link": "https://www.youtube.com/shorts/m4Wvi2Ko_mU"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b1a4f47eaf8fcd7acade5ba",
+     "link": "https://www.instagram.com/reel/Dgy0mihRIRs/"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-11T07:00:00.000Z",
+   "title": "Leo: Mars turns retrograde on January 10",
+   "kind": "event",
+   "area": "",
+   "sign": "Leo",
+   "lang": "en",
+   "folder": "f-043-leo-mars-retro",
+   "n": "F43",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b1a4f48563a660e27a346ac",
+     "link": "https://www.instagram.com/reel/DgzJUMxhD87/"
+    }
+   ],
+   "notAfter": "2027-01-10T12:54:00.000Z",
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-11T07:30:00.000Z",
+   "state": "waiting",
+   "title": "वृषभ राशि: 2027 में 5 काम जो आपको ज़रूर करने हैं",
+   "titleEn": "Taurus: 5 things you must do in 2027",
+   "kind": "five",
+   "area": "",
+   "sign": "Taurus",
+   "lang": "hi",
+   "folder": "i-009-taurus-5-things-hi",
+   "n": "I9",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "waiting"
+    },
+    {
+     "service": "facebook",
+     "status": "waiting"
+    }
+   ]
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-11T17:00:00.000Z",
+   "title": "Aquarius: 5 things you must do in 2027",
+   "kind": "five",
+   "area": "",
+   "sign": "Aquarius",
+   "lang": "en",
+   "folder": "i-012-aquarius-5-things",
+   "n": "I12",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b1ba1f9f8a960ad80f3bb5a",
+     "link": "https://www.instagram.com/reel/Dg0OKGVIiiQ/"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-11T22:00:00.000Z",
+   "title": "Why is Aries a ram? The golden fleece",
+   "kind": "myth",
+   "area": "",
+   "sign": "Aries",
+   "lang": "en",
+   "folder": "myth-005-aries",
+   "n": "M5",
+   "posts": [
+    {
+     "service": "youtube",
+     "status": "sent",
+     "postId": "6b1ba1f7661563a3c28d2f9f"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b1ba1fb623bb28540526f49"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-12T01:00:00Z",
+   "title": "Capricorn Moon. POV: it's New Year's Eve",
+   "kind": "",
+   "area": "",
+   "sign": "Capricorn",
+   "lang": "en",
+   "folder": "pov-001-capricorn-new-year",
+   "n": "PV1",
+   "posts": [
+    {
+     "service": "youtube",
+     "status": "sent",
+     "postId": "6b1c9220bc9ba00e32395d74",
+     "link": "https://www.youtube.com/shorts/6TnWVWp4rgA"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b1c9221eb81417f37de5c02",
+     "link": "https://www.instagram.com/reel/Dg1E0KcB8W4/"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-12T04:00:00Z",
+   "title": "Venus in Scorpio: how you love",
+   "kind": "",
+   "area": "",
+   "sign": "Scorpio",
+   "lang": "en",
+   "folder": "p-001-venus-in-scorpio",
+   "n": "P1",
+   "posts": [
+    {
+     "service": "youtube",
+     "status": "sent",
+     "postId": "6b1c9683bc9ba00e323a793e",
+     "link": "https://www.youtube.com/shorts/dJSZJ8fE2Kw"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b1c9688eb81417f37df82cd",
+     "link": "https://www.instagram.com/reel/Dg1ZVkwA-RA/"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-12T07:00:00Z",
+   "title": "Meet Saturn: strict, but on your side",
+   "kind": "myth",
+   "area": "",
+   "sign": null,
+   "lang": "en",
+   "folder": "mp-001-meet-saturn",
+   "n": "MP1",
+   "posts": [
+    {
+     "service": "youtube",
+     "status": "sent",
+     "postId": "6b1c9684e4127730e1318672",
+     "link": "https://www.youtube.com/shorts/AhQu3eDEYac"
+    },
+    {
+     "service": "instagram",
+     "status": "sent",
+     "postId": "6b1c9689e4127730e1318ab2",
+     "link": "https://www.instagram.com/reel/Dg1t_lbhYNe/"
+    }
+   ],
+   "state": "sent"
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-12T13:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "Cancer: why 2027 can be your best year",
+   "titleEn": "Cancer: why 2027 can be your best year",
+   "kind": "year",
+   "area": "",
+   "sign": "Cancer",
+   "lang": "hi",
+   "folder": "a-053-cancer-best-year-hi",
+   "n": "A53",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-12T13:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "Cancer: why 2027 can be your best year",
+   "titleEn": "Cancer: why 2027 can be your best year",
+   "kind": "year",
+   "area": "",
+   "sign": "Cancer",
+   "lang": "es",
+   "folder": "a-053-cancer-best-year-es",
+   "n": "A53",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-12T16:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "Sagittarius: Rahu and Ketu just changed signs",
+   "titleEn": "Sagittarius: Rahu and Ketu just changed signs",
+   "kind": "event",
+   "area": "",
+   "sign": "Sagittarius",
+   "lang": "hi",
+   "folder": "f-011-sagittarius-nodes-hi",
+   "n": "F11",
+   "posts": []
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-12T17:00:00Z",
+   "title": "Ranking the Moon signs by who'll actually keep their New Year's resolution (part 1 of 3)",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "en",
+   "folder": "r-001-new-year-resolutions-p1",
+   "n": "R1",
+   "posts": [
+    {
+     "service": "youtube",
+     "status": "queued",
+     "postId": "6b1c9686e4127730e1318673"
+    },
+    {
+     "service": "instagram",
+     "status": "queued",
+     "postId": "6b1c968ae4127730e1318ab3"
+    }
+   ],
+   "state": "queued"
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-12T18:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "Sagittarius: Rahu and Ketu just changed signs",
+   "titleEn": "Sagittarius: Rahu and Ketu just changed signs",
+   "kind": "event",
+   "area": "",
+   "sign": "Sagittarius",
+   "lang": "es",
+   "folder": "f-011-sagittarius-nodes-es",
+   "n": "F11",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-12T20:30:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-12T22:00:00.000Z",
+   "title": "Pisces Moon? Without your birth time, you might really be an Aquarius",
+   "kind": "sign",
+   "area": "",
+   "sign": "Pisces",
+   "lang": "en",
+   "folder": "edu-002-birth-time",
+   "n": "E2",
+   "posts": [
+    {
+     "service": "youtube",
+     "status": "queued",
+     "postId": "6b1c9687eb81417f37df82cc"
+    },
+    {
+     "service": "instagram",
+     "status": "queued",
+     "postId": "6b1c968bf30f22d70699a795"
+    }
+   ],
+   "state": "queued"
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-13T01:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-13T01:00:00Z",
+   "title": "Leo Moon. POV: nobody noticed your new haircut",
+   "kind": "",
+   "area": "",
+   "sign": "Leo",
+   "lang": "en",
+   "folder": "pov-003-leo-new-haircut",
+   "n": "PV3",
+   "posts": [
+    {
+     "service": "youtube",
+     "status": "queued",
+     "postId": "6b1c9b546424bceeb2ec7293"
+    },
+    {
+     "service": "instagram",
+     "status": "queued",
+     "postId": "6b1c9b55bc9ba00e323b8c67"
+    }
+   ],
+   "state": "queued"
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-13T02:30:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-13T07:30:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-13T13:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-13T13:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-13T16:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-13T17:00:00Z",
+   "title": "Ranking the Moon signs by who'll actually keep their New Year's resolution (part 2 of 3)",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "en",
+   "folder": "r-001-new-year-resolutions-p2",
+   "n": "R1",
+   "posts": [
+    {
+     "service": "youtube",
+     "status": "waiting"
+    },
+    {
+     "service": "instagram",
+     "status": "waiting"
+    }
+   ],
+   "state": "waiting"
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-13T18:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-13T20:30:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-14T01:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-14T02:30:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-14T07:30:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-14T13:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-14T13:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-14T16:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-14T18:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-14T20:30:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-15T01:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-15T02:30:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-15T07:30:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-15T13:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-15T13:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-15T16:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-15T18:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-15T20:30:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-16T01:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-16T02:30:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-16T07:30:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-16T13:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-16T13:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-16T16:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-16T18:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-16T20:30:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-17T01:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-17T02:30:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-17T07:30:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-17T13:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-17T13:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-17T16:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-17T18:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-17T20:30:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-18T01:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-18T02:30:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-18T07:30:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-18T13:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-18T13:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-18T16:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-18T18:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-18T20:30:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-19T01:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-19T02:30:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-19T07:30:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-19T13:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-19T13:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-19T16:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-19T18:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-19T20:30:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-20T01:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-20T02:30:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-20T07:30:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-20T13:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-20T13:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-20T16:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-20T18:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-20T20:30:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-21T01:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-21T02:30:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-21T07:30:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-21T13:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-21T13:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-21T16:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-21T18:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-21T20:30:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-22T01:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-22T02:30:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-22T07:30:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-22T13:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-22T13:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-22T16:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-22T18:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-22T20:30:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-23T01:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-23T02:30:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-23T07:30:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-23T13:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-23T13:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-23T16:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-23T18:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-23T20:30:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-24T01:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-24T02:30:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-24T07:30:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-24T13:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-24T13:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-24T16:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-24T18:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-24T20:30:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-25T01:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-25T02:30:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-25T07:30:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-25T13:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-25T13:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-25T16:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-25T18:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-25T20:30:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_spain",
+   "at": "2026-12-26T01:00:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "es",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-26T02:30:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2026-12-26T07:30:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  }
+ ],
+ "films": [
+  {
+   "folder": "astro-001-not-your-sign",
+   "n": "",
+   "kind": "topic",
+   "area": "",
+   "sign": null,
+   "postIds": [
+    "6afb1f68ea36834a96c1814c",
+    "6afb1f6812f2f788dabafd34"
+   ]
+  },
+  {
+   "folder": "ag-001-sade-sati",
+   "n": "1",
+   "kind": "topic",
+   "area": "",
+   "sign": null,
+   "postIds": [
+    "6afb27c90c8c027c5733c7fa",
+    "6afb27ca56f128f114f87675"
+   ]
+  },
+  {
+   "folder": "ag-002-when-married",
+   "n": "2",
+   "kind": "topic",
+   "area": "",
+   "sign": null,
+   "postIds": [
+    "6afb27cb0c8c027c5733c897",
+    "6afb27cc37f32fd42a386716"
+   ]
+  },
+  {
+   "folder": "ag-003-sun-1st-house",
+   "n": "3",
+   "kind": "topic",
+   "area": "",
+   "sign": null,
+   "postIds": [
+    "6afbf4f2df36f4d825743d74",
+    "6afc8e8f7a7b613f1693c7bb",
+    "6afc8e907a7b613f1693c7ec"
+   ]
+  },
+  {
+   "folder": "ag-004-love-or-arranged",
+   "n": "4",
+   "kind": "area",
+   "area": "love",
+   "sign": null,
+   "postIds": [
+    "6afbf4f4f83aaca8f3b4bdd2",
+    "6afc8e92afa176f5999eb483",
+    "6afc8e93afa176f5999eb4b4"
+   ]
+  },
+  {
+   "folder": "mo-202612-aries",
+   "n": "month-2026-12-aries",
+   "kind": "month",
+   "area": "",
+   "sign": "Aries",
+   "postIds": [
+    "6afc8cd9a166de7b3ec4c1d1",
+    "6afc8cdaf78506c8dd3aab0e",
+    "6afc8e95104bf3e6249575a5"
+   ]
+  },
+  {
+   "folder": "ag-005-rahu-mahadasha",
+   "n": "5",
+   "kind": "topic",
+   "area": "",
+   "sign": null,
+   "postIds": [
+    "6afc8cdbafa176f5999e1f33",
+    "6afc8cdc0ec7d2b08234663c",
+    "6afc8e97f78506c8dd3b4b54"
+   ]
+  },
+  {
+   "folder": "sg-001-aries-2027",
+   "n": "S1",
+   "kind": "year",
+   "area": "",
+   "sign": "Aries",
+   "postIds": [
+    "6afc8cdd7a7b613f16931cc8",
+    "6afc8cddf78506c8dd3aad6a",
+    "6afc8e9aafa176f5999eb782"
+   ]
+  },
+  {
+   "folder": "mo-202612-taurus",
+   "n": "month-2026-12-taurus",
+   "kind": "month",
+   "area": "",
+   "sign": "Taurus",
+   "postIds": [
+    "6afd47d20f01b387a1622ce5",
+    "6afd47d20f01b387a1622d1c",
+    "6afd47d3739d5342ff0d3497"
+   ]
+  },
+  {
+   "folder": "ag-006-spouse-look",
+   "n": "6",
+   "kind": "topic",
+   "area": "",
+   "sign": null,
+   "postIds": [
+    "6afd47d42a7c523fe2b11c82",
+    "6afd47d4152518c7f464e1c1",
+    "6afd47d5739d5342ff0d3511"
+   ]
+  },
+  {
+   "folder": "sg-002-taurus-2027",
+   "n": "S2",
+   "kind": "year",
+   "area": "",
+   "sign": "Taurus",
+   "postIds": [
+    "6afd47d6152518c7f464e2e6",
+    "6afd47d7e7dde8d4fcd06930",
+    "6afd47d7e7dde8d4fcd06968"
+   ]
+  },
+  {
+   "folder": "story-001-scorpio-rising",
+   "n": "A1",
+   "kind": "story",
+   "area": "",
+   "sign": "Scorpio",
+   "postIds": [
+    "6b00173f29e3b73db736be4a",
+    "6b001740d6ba71125faea026",
+    "6b001741b3576a91c14d19d1"
+   ]
+  },
+  {
+   "folder": "story-004-manglik",
+   "n": "9",
+   "kind": "story",
+   "area": "",
+   "sign": null,
+   "postIds": [
+    "6b001742d6ba71125faea117",
+    "6b00174329e3b73db736beea"
+   ]
+  },
+  {
+   "folder": "sg-003-gemini-2027",
+   "n": "sg-003-gemini-2027",
+   "kind": "year",
+   "area": "",
+   "sign": "Gemini",
+   "postIds": [
+    "6b00b5335e993799d82ae728",
+    "6b00b534d9cbb430a1f770f7",
+    "6b00b5359ffbc8503cd609b6"
+   ]
+  },
+  {
+   "folder": "sg-004-cancer-2027",
+   "n": "sg-004-cancer-2027",
+   "kind": "year",
+   "area": "",
+   "sign": "Cancer",
+   "postIds": [
+    "6b00b53620a2d09a0aadd6aa",
+    "6b00b5379ffbc8503cd60b02",
+    "6b00b538d9cbb430a1f772b3"
+   ]
+  },
+  {
+   "folder": "ag-007-saturn-7th-house",
+   "n": "ag-007-saturn-7th-house",
+   "kind": "topic",
+   "area": "",
+   "sign": null,
+   "postIds": [
+    "6b00b53b20a2d09a0aaddaf3",
+    "6b00b53c20a2d09a0aaddb79"
+   ]
+  },
+  {
+   "folder": "wk-20261123-earth",
+   "n": "wk-20261123-earth",
+   "kind": "week",
+   "area": "",
+   "sign": "Taurus",
+   "postIds": [
+    "6b00b541dd205ed77996c4a4",
+    "6b00b542d9cbb430a1f7777b",
+    "6b00b543d9cbb430a1f777cf"
+   ]
+  },
+  {
+   "folder": "ag-008-when-job",
+   "n": "ag-008-when-job",
+   "kind": "topic",
+   "area": "",
+   "sign": null,
+   "postIds": [
+    "6b00b5445102766245d1b706",
+    "6b00b5455102766245d1b76e"
+   ]
+  },
+  {
+   "folder": "a-002-pisces-2027",
+   "n": "A2",
+   "kind": "year",
+   "area": "",
+   "sign": "Pisces",
+   "postIds": [
+    "6b00bcba5102766245d4c9a3",
+    "6b00bcbb9ffbc8503cd8f2f7",
+    "6b00bcbcdd205ed77999fb28"
+   ]
+  },
+  {
+   "folder": "a-003-leo-2027",
+   "n": "A3",
+   "kind": "year",
+   "area": "",
+   "sign": "Leo",
+   "postIds": [
+    "6b013ac7dd205ed779c434ca",
+    "6b013ac820a2d09a0adb3689",
+    "6b013ac8d9cbb430a1252b9b"
+   ]
+  },
+  {
+   "folder": "b-011-rahu-in-5th",
+   "n": "11",
+   "kind": "topic",
+   "area": "",
+   "sign": null,
+   "postIds": [
+    "6b013b5dd9cbb430a1254dea",
+    "6b013b5e5e993799d858d0d3"
+   ]
+  },
+  {
+   "folder": "c-002-virgo-love-now",
+   "n": "C2",
+   "kind": "area",
+   "area": "love",
+   "sign": "Virgo",
+   "postIds": [
+    "6b028dd2d864a01105a149c0",
+    "6b028dd302479690922c492f",
+    "6b028dd302479690922c4961"
+   ]
+  },
+  {
+   "folder": "b-012-meet-spouse",
+   "n": "12",
+   "kind": "topic",
+   "area": "",
+   "sign": null,
+   "postIds": [
+    "6b028dd5cc364169c1327120",
+    "6b028dd5cc364169c1327149"
+   ]
+  },
+  {
+   "folder": "a-006-capricorn-2027",
+   "n": "A6",
+   "kind": "year",
+   "area": "",
+   "sign": "Capricorn",
+   "postIds": [
+    "6b034020846b0ee907af72c0",
+    "6b034021c72676f5e95387ec",
+    "6b034021c72676f5e9538816"
+   ]
+  },
+  {
+   "folder": "a-008-aquarius-2027",
+   "n": "A8",
+   "kind": "year",
+   "area": "",
+   "sign": "Aquarius",
+   "postIds": [
+    "6b034027846b0ee907af78a7",
+    "6b034028bf5d5a73b6b62760",
+    "6b034028c72676f5e9538d77"
+   ]
+  },
+  {
+   "folder": "a-011-sagittarius-2027",
+   "n": "A11",
+   "kind": "year",
+   "area": "",
+   "sign": "Sagittarius",
+   "postIds": [
+    "6b03402a846b0ee907af79d9",
+    "6b03402abf5d5a73b6b62892",
+    "6b03402bd5eabfb8ccd23354"
+   ]
+  },
+  {
+   "folder": "c-004-libra-now",
+   "n": "C4",
+   "kind": "now",
+   "area": "",
+   "sign": "Libra",
+   "postIds": [
+    "6b03e189a6de38de9ec60fe7",
+    "6b03e18ad5eabfb8cc10c8e4",
+    "6b03e18bd864a011052a1eff"
+   ]
+  },
+  {
+   "folder": "a-017-cancer-love-2027",
+   "n": "C6",
+   "kind": "area",
+   "area": "love",
+   "sign": "Cancer",
+   "postIds": [
+    "6b03e191cc364169c1b92cb4",
+    "6b03e191cc364169c1b92d09",
+    "6b03e192c72676f5e991c787"
+   ]
+  },
+  {
+   "folder": "all-001-aries",
+   "n": "E1",
+   "kind": "sign",
+   "area": "",
+   "sign": null,
+   "postIds": [
+    "6b03e194d864a011052a2189",
+    "6b03e194a6de38de9ec61743"
+   ]
+  },
+  {
+   "folder": "a-031-gemini-career-2027",
+   "n": "A31",
+   "kind": "area",
+   "area": "career",
+   "sign": "Gemini",
+   "postIds": [
+    "6b0533e9060d9b6482533026",
+    "6b0533e9060d9b6482533070",
+    "6b0533eaf1f043512327c31f",
+    "6b0e6520ea667602cb922359"
+   ]
+  },
+  {
+   "folder": "f-001-cancer-nodes",
+   "n": "F1",
+   "kind": "event",
+   "area": "",
+   "sign": "Cancer",
+   "postIds": [
+    "6b0533ebca4899309e656cb9",
+    "6b0533ec286252d7383d8f75",
+    "6b0d13bcccd88670286739f1"
+   ]
+  },
+  {
+   "folder": "a-009-virgo-2027",
+   "n": "A9",
+   "kind": "year",
+   "area": "",
+   "sign": "Virgo",
+   "postIds": [
+    "6b0533ed286252d7383d8fe8",
+    "6b0533ee31056e7b6e7e6fc1",
+    "6b0afc32c2294c5dfcdb8a93",
+    "6b0e82c9573fd523b5139d44",
+    "6b0c816b7409e3e862a800b9"
+   ]
+  },
+  {
+   "folder": "d-001-scorpio-career",
+   "n": "D1",
+   "kind": "area",
+   "area": "career",
+   "sign": "Scorpio",
+   "postIds": [
+    "6b051cb69a4bd32ca3f67877",
+    "6b051cb76734c08a26b3da73"
+   ]
+  },
+  {
+   "folder": "a-013-scorpio-love-2027",
+   "n": "A13",
+   "kind": "area",
+   "area": "love",
+   "sign": "Scorpio",
+   "postIds": [
+    "6b06860622dfb7833a896e33",
+    "6b06860740e1d58d1206bb31",
+    "6b068608c68d7845a48b7c08",
+    "6b0fbfd39d8ac2ded16ca234"
+   ]
+  },
+  {
+   "folder": "b-017-rahu-last-years",
+   "n": "17",
+   "kind": "topic",
+   "area": "",
+   "sign": null,
+   "postIds": [
+    "6b06860e40e1d58d1206be88",
+    "6b06860f9cddd8483ab7b0ba"
+   ]
+  },
+  {
+   "folder": "a-012-libra-2027",
+   "n": "A12",
+   "kind": "year",
+   "area": "",
+   "sign": "Libra",
+   "postIds": [
+    "6b068611b6204bca46d38209",
+    "6b068611b6204bca46d38255",
+    "6b0afc29c2294c5dfcdb82a2",
+    "6b0c86c77409e3e862aaa2e6"
+   ]
+  },
+  {
+   "folder": "cmp-001-aries",
+   "n": "CMP1",
+   "kind": "sign",
+   "area": "",
+   "sign": "Aries",
+   "postIds": [
+    "6b0767e1b8e2338b856d5f87",
+    "6b0767e2b96dd8d3516bec59"
+   ]
+  },
+  {
+   "folder": "all-002-scorpio",
+   "n": "E2",
+   "kind": "sign",
+   "area": "",
+   "sign": null,
+   "postIds": [
+    "6b07d791d96a331f4a69430c",
+    "6b07d792d96a331f4a694363"
+   ]
+  },
+  {
+   "folder": "all-003-gemini",
+   "n": "E3",
+   "kind": "sign",
+   "area": "",
+   "sign": null,
+   "postIds": [
+    "6b07d793d96a331f4a6943ef",
+    "6b07d7947cb39d7aa357c55b"
+   ]
+  },
+  {
+   "folder": "c-018-capricorn-love-2027",
+   "n": "A18",
+   "kind": "area",
+   "area": "love",
+   "sign": "Capricorn",
+   "postIds": [
+    "6b07d79663939e1d007c62d5",
+    "6b07d79617fc84b971ad0f8c",
+    "6b07d797f13f49a9259b6290"
+   ]
+  },
+  {
+   "folder": "all-004-leo",
+   "n": "E4",
+   "kind": "sign",
+   "area": "",
+   "sign": null,
+   "postIds": [
+    "6b09292b049983dcfb96306d",
+    "6b0afc24b9b186a7f7ba0047"
+   ]
+  },
+  {
+   "folder": "f-003-aries-nodes",
+   "n": "F3",
+   "kind": "event",
+   "area": "",
+   "sign": "Aries",
+   "postIds": [
+    "6b09292c049983dcfb9631de",
+    "6b0afc265b62080e00235237"
+   ]
+  },
+  {
+   "folder": "a-037-pisces-2027",
+   "n": "A37",
+   "kind": "year",
+   "area": "",
+   "sign": "Pisces",
+   "postIds": [
+    "6b092931776ce21276f2e6b0",
+    "6b0929321fd46e62e71e482c",
+    "6b0afc2ab9b186a7f7ba0905",
+    "6b10bac3f45a8107a9706d06"
+   ]
+  },
+  {
+   "folder": "a-033-virgo-money-2027",
+   "n": "A33",
+   "kind": "area",
+   "area": "money",
+   "sign": "Virgo",
+   "postIds": [
+    "6b092934776ce21276f2e730",
+    "6b092934062ed764a8ef7ade",
+    "6b0afc2c4922b25e3fc7e6a9",
+    "6b0fbfd1587c7033f5a0c1a2"
+   ]
+  },
+  {
+   "folder": "fam-001-scorpio",
+   "n": "G1",
+   "kind": "famous",
+   "area": "",
+   "sign": "Scorpio",
+   "postIds": [
+    "6b0a8083d7e53b12ebe80224",
+    "6b0afc2eb9b186a7f7ba0b82"
+   ]
+  },
+  {
+   "folder": "a-038-cancer-2027",
+   "n": "A38",
+   "kind": "year",
+   "area": "",
+   "sign": "Cancer",
+   "postIds": [
+    "6b0a8089d7e53b12ebe80447",
+    "6b0a808ad718580fbd68e051",
+    "6b0afc345b62080e00235b11"
+   ]
+  },
+  {
+   "folder": "a-026-pisces-money-2027",
+   "n": "A26",
+   "kind": "area",
+   "area": "money",
+   "sign": "Pisces",
+   "postIds": [
+    "6b0a808bfe7140cdac9a6639",
+    "6b0a808cd089f5457197347a",
+    "6b0afc364922b25e3fc7ea8b"
+   ]
+  },
+  {
+   "folder": "fam-002-libra",
+   "n": "G2",
+   "kind": "famous",
+   "area": "",
+   "sign": "Libra",
+   "postIds": [
+    "6b0bc20b5e276ead9f052648",
+    "6b0c8165ccd8867028249331"
+   ]
+  },
+  {
+   "folder": "f-006-aquarius-nodes",
+   "n": "F6",
+   "kind": "event",
+   "area": "",
+   "sign": "Aquarius",
+   "postIds": [
+    "6b0bccd45d4376bde30f0281",
+    "6b0c81673e3c740122dee584"
+   ]
+  },
+  {
+   "folder": "c-019-gemini-love-2027",
+   "n": "A19",
+   "kind": "area",
+   "area": "love",
+   "sign": "Gemini",
+   "postIds": [
+    "6b0bccdc5e276ead9f090ee4",
+    "6b0bccdd64285fb3376d9212",
+    "6b12b50d08a75e62e937f5e0"
+   ]
+  },
+  {
+   "folder": "a-042-scorpio-2027",
+   "n": "A42",
+   "kind": "year",
+   "area": "",
+   "sign": "Scorpio",
+   "postIds": [
+    "6b0d1865f861a56d8762e9c1",
+    "6b0d1866f3fb620256a527d2",
+    "6b0d1866fdca5b48943dc780"
+   ]
+  },
+  {
+   "folder": "i-001-pisces-5-things",
+   "n": "I1",
+   "kind": "five",
+   "area": "",
+   "sign": "Pisces",
+   "postIds": [
+    "6b0dae4342dcfbc402a04a55",
+    "6b0dae4485c239eb779efc45",
+    "6b0dae46935a1cc47edd7981"
+   ]
+  },
+  {
+   "folder": "i-002-capricorn-5-things",
+   "n": "I2",
+   "kind": "five",
+   "area": "",
+   "sign": "Capricorn",
+   "postIds": [
+    "6b0e70ac48bc0a8b6eeb6e61",
+    "6b0e70ae0da1630b29d0d402"
+   ]
+  },
+  {
+   "folder": "f-005-libra-nodes",
+   "n": "F5",
+   "kind": "event",
+   "area": "",
+   "sign": "Libra",
+   "postIds": [
+    "6b0e70b010c83b182a9dd3f8",
+    "6b0e70b1d9c179bf35604c60"
+   ]
+  },
+  {
+   "folder": "f-007-taurus-nodes",
+   "n": "F7",
+   "kind": "event",
+   "area": "",
+   "sign": "Taurus",
+   "postIds": [
+    "6b0e70b248bc0a8b6eeb74d1",
+    "6b0e70b348bc0a8b6eeb755a"
+   ]
+  },
+  {
+   "folder": "j-001-born-4-13-22-31",
+   "n": "J1",
+   "kind": "birth",
+   "area": "",
+   "sign": null,
+   "postIds": [
+    "6b0eab6a1aaeadf702c956f2",
+    "6b0eb7352b5c0cc668807499"
+   ]
+  },
+  {
+   "folder": "a-028-aries-career-2027",
+   "n": "A28",
+   "kind": "area",
+   "area": "career",
+   "sign": "Aries",
+   "postIds": [
+    "6b1010312aec3e7dab9cc577",
+    "6b1010352aec3e7dab9cc6ce",
+    "6b101036ac2425ed99407921"
+   ]
+  },
+  {
+   "folder": "i-003-cancer-5-things",
+   "n": "I3",
+   "kind": "five",
+   "area": "",
+   "sign": "Cancer",
+   "postIds": [
+    "6b10103460f4a9e9a54889f8",
+    "6b1010382aec3e7dab9cc7cd"
+   ]
+  },
+  {
+   "folder": "j-002-born-8-17-26",
+   "n": "J2",
+   "kind": "birth",
+   "area": "",
+   "sign": null,
+   "postIds": [
+    "6b101088c8fd4a300f3cc797",
+    "6b10108ac8fd4a300f3ccacc"
+   ]
+  },
+  {
+   "folder": "i-005-scorpio-5-things",
+   "n": "I5",
+   "kind": "five",
+   "area": "",
+   "sign": "Scorpio",
+   "postIds": [
+    "6b110f7ff2ff418fa8b8f58a",
+    "6b110f82f2ff418fa8b8f67d"
+   ]
+  },
+  {
+   "folder": "i-006-leo-5-things",
+   "n": "I6",
+   "kind": "five",
+   "area": "",
+   "sign": "Leo",
+   "postIds": [
+    "6b126431bfab66921bcda879",
+    "6b126432bfab66921bcda8eb",
+    "6b12ff8231ea7d1e8fc9bebb"
+   ]
+  },
+  {
+   "folder": "a-049-libra-best-year-career",
+   "n": "A49",
+   "kind": "area",
+   "area": "career",
+   "sign": "Libra",
+   "postIds": [
+    "6b12c2d6b8335b08b404edc6",
+    "6b12c2d9b4aacbb2205de30e"
+   ]
+  },
+  {
+   "folder": "f-025-scorpio-new-moon",
+   "n": "F25",
+   "kind": "event",
+   "area": "",
+   "sign": "Scorpio",
+   "postIds": [
+    "6b12d05a22b30324791a387b"
+   ]
+  },
+  {
+   "folder": "i-004-aries-5-things",
+   "n": "I4",
+   "kind": "five",
+   "area": "",
+   "sign": "Aries",
+   "postIds": [
+    "6b12d05b27b613328e984736"
+   ]
+  },
+  {
+   "folder": "f-026-pisces-saturn-direct",
+   "n": "F26",
+   "kind": "event",
+   "area": "",
+   "sign": "Pisces",
+   "postIds": [
+    "6b13aae2553e4aa09cf2fe5a"
+   ]
+  },
+  {
+   "folder": "a-050-aquarius-best-year-job",
+   "n": "A50",
+   "kind": "year",
+   "area": "",
+   "sign": "Aquarius",
+   "postIds": [
+    "6b135dc7440ea314294853a6",
+    "6b135dc8a9e9f3efc0e921b9"
+   ]
+  },
+  {
+   "folder": "k-001-capricorn-stuck-at-work",
+   "n": "K1",
+   "kind": "situation",
+   "area": "",
+   "sign": "Capricorn",
+   "postIds": [
+    "6b130417d8e0a5f40ba51a70",
+    "6b13041aff336df634fcd83c"
+   ]
+  },
+  {
+   "folder": "a-051-capricorn-best-year-marriage",
+   "n": "A51",
+   "kind": "year",
+   "area": "",
+   "sign": "Capricorn",
+   "postIds": [
+    "6b14af31917a597feb73283c",
+    "6b14af331835e1e9e9ffaf60"
+   ]
+  },
+  {
+   "folder": "i-007-gemini-5-things",
+   "n": "I7",
+   "kind": "five",
+   "area": "",
+   "sign": "Gemini",
+   "postIds": [
+    "6b140679f3705dcc30dee45d"
+   ]
+  },
+  {
+   "folder": "l-002-taurus-virgo",
+   "n": "L2",
+   "kind": "pair",
+   "area": "",
+   "sign": "Taurus+Virgo",
+   "postIds": [
+    "6b13b707791eaf0af25df297",
+    "6b13b709553e4aa09cf8479c"
+   ]
+  },
+  {
+   "folder": "k-002-leo-relationship-confusing",
+   "n": "K2",
+   "kind": "situation",
+   "area": "",
+   "sign": "Leo",
+   "postIds": [
+    "6b150789b4760ec00e5380a2",
+    "6b15078bb4760ec00e5381fd"
+   ]
+  },
+  {
+   "folder": "j-004-born-3-12-21-30",
+   "n": "J4",
+   "kind": "birth",
+   "area": "",
+   "sign": null,
+   "postIds": [
+    "6b1557fa917a597febc0288e"
+   ]
+  },
+  {
+   "folder": "i-008-libra-5-things",
+   "n": "I8",
+   "kind": "five",
+   "area": "",
+   "sign": "Libra",
+   "postIds": [
+    "6b1557fc8f3fff7d72f18284"
+   ]
+  },
+  {
+   "folder": "a-052-pisces-best-year-love",
+   "n": "A52",
+   "kind": "area",
+   "area": "love",
+   "sign": "Pisces",
+   "postIds": [
+    "6b1600bfe64ea5ccb4fa0cfc",
+    "6b1600c016d4a81b5a064805"
+   ]
+  },
+  {
+   "folder": "f-029-virgo-saturn-direct",
+   "n": "F29",
+   "kind": "event",
+   "area": "",
+   "sign": "Virgo",
+   "postIds": [
+    "6b1717d9505fea9165573b39"
+   ]
+  },
+  {
+   "folder": "i-009-taurus-5-things",
+   "n": "I9",
+   "kind": "five",
+   "area": "",
+   "sign": "Taurus",
+   "postIds": [
+    "6b16a22a4d9e3a0d21864766"
+   ]
+  },
+  {
+   "folder": "f-011-sagittarius-nodes",
+   "n": "F11",
+   "kind": "event",
+   "area": "",
+   "sign": "Sagittarius",
+   "postIds": [
+    "6b16857bf1d9b08dfa0f94cc"
+   ]
+  },
+  {
+   "folder": "fc-001-harry-potter",
+   "n": "FC1",
+   "kind": "character",
+   "area": "",
+   "sign": null,
+   "postIds": [
+    "6b17c49b6e225e329e0b5b44"
+   ]
+  },
+  {
+   "folder": "myth-001-cancer",
+   "n": "M1",
+   "kind": "myth",
+   "area": "",
+   "sign": "Cancer",
+   "postIds": [
+    "6b17133c8fa1139c5ddced7c",
+    "6b171341481f4fcfe5b578b4",
+    "6b1738c1ed2dd96a9064a837"
+   ]
+  },
+  {
+   "folder": "myth-002-rahu-ketu",
+   "n": "M2",
+   "kind": "myth",
+   "area": "",
+   "sign": null,
+   "postIds": [
+    "6b17ab6894f7f1d40f7b81f4",
+    "6b17ab69e9a01f6c1cab8293"
+   ]
+  },
+  {
+   "folder": "f-008-scorpio-nodes",
+   "n": "F8",
+   "kind": "event",
+   "area": "",
+   "sign": "Scorpio",
+   "postIds": [
+    "6b17ab6b94f7f1d40f7b848f"
+   ]
+  },
+  {
+   "folder": "i-010-sagittarius-5-things",
+   "n": "I10",
+   "kind": "five",
+   "area": "",
+   "sign": "Sagittarius",
+   "postIds": [
+    "6b184f5292559be292910428"
+   ]
+  },
+  {
+   "folder": "a-029-cancer-career-2027",
+   "n": "A29",
+   "kind": "area",
+   "area": "career",
+   "sign": "Cancer",
+   "postIds": [
+    "6b18fbe73b428e50b4ff4fb3",
+    "6b18fbea638e076e19a5b861"
+   ]
+  },
+  {
+   "folder": "myth-003-leo",
+   "n": "M3",
+   "kind": "myth",
+   "area": "",
+   "sign": "Leo",
+   "postIds": [
+    "6b18fbe8485da12a24fcf7b1",
+    "6b18fbec22af886300ea630a"
+   ]
+  },
+  {
+   "folder": "f-031-aquarius-jupiter-retro",
+   "n": "F31",
+   "kind": "event",
+   "area": "",
+   "sign": "Aquarius",
+   "postIds": [
+    "6b1941e2374725a8ef29e545"
+   ]
+  },
+  {
+   "folder": "y-002-pisces-2027-better",
+   "n": "Y2",
+   "kind": "better",
+   "area": "",
+   "sign": "Pisces",
+   "postIds": [
+    "6b18fbe922af886300ea628b",
+    "6b1941e0374725a8ef29e416"
+   ]
+  },
+  {
+   "folder": "i-011-virgo-5-things",
+   "n": "I11",
+   "kind": "five",
+   "area": "",
+   "sign": "Virgo",
+   "postIds": [
+    "6b1a4f42c0e3979f17cf3d2e"
+   ]
+  },
+  {
+   "folder": "myth-004-chandra-moon",
+   "n": "M4",
+   "kind": "myth",
+   "area": "",
+   "sign": null,
+   "postIds": [
+    "6b1a4f3edaef79825d83c850",
+    "6b1a4f44ea9a707d394c956e"
+   ]
+  },
+  {
+   "folder": "y-003-scorpio-2027-better",
+   "n": "Y3",
+   "kind": "better",
+   "area": "",
+   "sign": "Scorpio",
+   "postIds": [
+    "6b1a4f40eaf8fcd7acade3f2",
+    "6b1a4f45563a660e27a3469a"
+   ]
+  },
+  {
+   "folder": "l-006-gemini-libra",
+   "n": "L6",
+   "kind": "pair",
+   "area": "",
+   "sign": "Gemini+Libra",
+   "postIds": [
+    "6b1a4f41563a660e27a345a3",
+    "6b1a4f47eaf8fcd7acade5ba"
+   ]
+  },
+  {
+   "folder": "f-043-leo-mars-retro",
+   "n": "F43",
+   "kind": "event",
+   "area": "",
+   "sign": "Leo",
+   "postIds": [
+    "6b1a4f48563a660e27a346ac"
+   ]
+  },
+  {
+   "folder": "i-012-aquarius-5-things",
+   "n": "I12",
+   "kind": "five",
+   "area": "",
+   "sign": "Aquarius",
+   "postIds": [
+    "6b1ba1f9f8a960ad80f3bb5a"
+   ]
+  },
+  {
+   "folder": "myth-005-aries",
+   "n": "M5",
+   "kind": "myth",
+   "area": "",
+   "sign": "Aries",
+   "postIds": [
+    "6b1ba1f7661563a3c28d2f9f",
+    "6b1ba1fb623bb28540526f49"
+   ]
+  },
+  {
+   "folder": "t-001-full-moon-nov24",
+   "n": "list",
+   "kind": "list",
+   "area": "",
+   "sign": null,
+   "postIds": [
+    "6b01e1718bd84d59660d1d76",
+    "6b01e172142c957519357260"
+   ]
+  },
+  {
+   "folder": "l-001-best-trait",
+   "n": "list",
+   "kind": "list",
+   "area": "",
+   "sign": null,
+   "postIds": [
+    "6b01e1730247969092f2ceac",
+    "6b01e1748bd84d59660d2075"
+   ]
+  },
+  {
+   "folder": "l-002-worst-habit",
+   "n": "list",
+   "kind": "list",
+   "area": "",
+   "sign": null,
+   "postIds": [
+    "6b01e684846b0ee9072df406",
+    "6b01e6850247969092f476b4"
+   ]
+  },
+  {
+   "folder": "t-003-this-week-nov23",
+   "n": "list",
+   "kind": "list",
+   "area": "",
+   "sign": null,
+   "postIds": [
+    "6b027918d864a011059ad0bb",
+    "6b027918846b0ee9075fb0f5"
+   ]
+  },
+  {
+   "folder": "p-001-most-problematic",
+   "n": "list",
+   "kind": "list",
+   "area": "",
+   "sign": null,
+   "postIds": [
+    "6b0363c5d864a01105fa6f3d",
+    "6b0363c5bf5d5a73b6c4efd8"
+   ]
+  },
+  {
+   "folder": "a-006-capricorn-2027-es",
+   "n": "",
+   "kind": "year",
+   "area": "",
+   "sign": "Capricorn",
+   "postIds": [
+    "6b11cb03a020c73406d61057"
+   ]
+  },
+  {
+   "folder": "f-006-aquarius-nodes-es",
+   "n": "",
+   "kind": "event",
+   "area": "",
+   "sign": "Aquarius",
+   "postIds": [
+    "6b127f64e76b3bcd56c81d94"
+   ]
+  },
+  {
+   "folder": "f-005-libra-nodes-es",
+   "n": "",
+   "kind": "event",
+   "area": "",
+   "sign": "Libra",
+   "postIds": [
+    "6b127f65881f644bb5c9d5f4"
+   ]
+  },
+  {
+   "folder": "a-002-pisces-2027-es",
+   "n": "",
+   "kind": "year",
+   "area": "",
+   "sign": "Pisces",
+   "postIds": [
+    "6b127f67f7e4c2b6c303bf00"
+   ]
+  },
+  {
+   "folder": "a-006-capricorn-2027-hi",
+   "n": "",
+   "kind": "year",
+   "area": "",
+   "sign": "Capricorn",
+   "postIds": [
+    "6b127f5cf7e4c2b6c303bb55"
+   ]
+  },
+  {
+   "folder": "f-005-libra-nodes-hi",
+   "n": "",
+   "kind": "event",
+   "area": "",
+   "sign": "Libra",
+   "postIds": [
+    "6b127f5f1f7dc009b2e08b56"
+   ]
+  },
+  {
+   "folder": "a-002-pisces-2027-hi",
+   "n": "",
+   "kind": "year",
+   "area": "",
+   "sign": "Pisces",
+   "postIds": [
+    "6b127f61881f644bb5c9d34b"
+   ]
+  },
+  {
+   "folder": "a-042-scorpio-2027-hi",
+   "n": "",
+   "kind": "year",
+   "area": "",
+   "sign": "Scorpio",
+   "postIds": [
+    "6b1539e58f3fff7d72e18d18"
+   ]
+  },
+  {
+   "folder": "i-002-capricorn-5-things-hi",
+   "n": "",
+   "kind": "five",
+   "area": "",
+   "sign": "Capricorn",
+   "postIds": [
+    "6b1539ec917a597febafe777",
+    "6b15ae6d584d9bf481ebc95f"
+   ]
+  },
+  {
+   "folder": "sg-004-cancer-2027-hi",
+   "n": "",
+   "kind": "year",
+   "area": "",
+   "sign": "Cancer",
+   "postIds": [
+    "6b15caebe86a979a5a5c60bc",
+    "6b15caf037b636f583f95d91"
+   ]
+  },
+  {
+   "folder": "a-008-aquarius-2027-hi",
+   "n": "",
+   "kind": "year",
+   "area": "",
+   "sign": "Aquarius",
+   "postIds": [
+    "6b164e2866486dea50a7069c",
+    "6b164e2966486dea50a706dd"
+   ]
+  },
+  {
+   "folder": "a-042-scorpio-2027-es",
+   "n": "",
+   "kind": "year",
+   "area": "",
+   "sign": "Scorpio",
+   "postIds": [
+    "6b132467eeb274c85c08ac0f",
+    "6b13246fe6d8f4e4b9a98968"
+   ]
+  },
+  {
+   "folder": "i-002-capricorn-5-things-es",
+   "n": "",
+   "kind": "five",
+   "area": "",
+   "sign": "Capricorn",
+   "postIds": [
+    "6b1324688375ebce2d7fa5b9",
+    "6b1324706a4ff8487fb48215"
+   ]
+  },
+  {
+   "folder": "sg-004-cancer-2027-es",
+   "n": "",
+   "kind": "year",
+   "area": "",
+   "sign": "Cancer",
+   "postIds": [
+    "6b148af21835e1e9e9eeac27",
+    "6b1324721925655da3c25880"
+   ]
+  },
+  {
+   "folder": "a-008-aquarius-2027-es",
+   "n": "",
+   "kind": "year",
+   "area": "",
+   "sign": "Aquarius",
+   "postIds": [
+    "6b1539ed6f7991d6c5368d51",
+    "6b1324736a4ff8487fb488bf"
+   ]
+  },
+  {
+   "folder": "sg-001-aries-2027-hi",
+   "n": "",
+   "kind": "year",
+   "area": "",
+   "sign": "Aries",
+   "postIds": [
+    "6b1539e66f7991d6c5368b50"
+   ]
+  },
+  {
+   "folder": "i-001-pisces-5-things-hi",
+   "n": "",
+   "kind": "five",
+   "area": "",
+   "sign": "Pisces",
+   "postIds": [
+    "6b1539e7b4760ec00e6be87a",
+    "6b15ae6553f3e69d92df68fe"
+   ]
+  },
+  {
+   "folder": "sg-003-gemini-2027-hi",
+   "n": "",
+   "kind": "year",
+   "area": "",
+   "sign": "Gemini",
+   "postIds": [
+    "6b1539e9917a597febafe6be",
+    "6b15ae670b3f568c37ced377"
+   ]
+  },
+  {
+   "folder": "a-012-libra-2027-hi",
+   "n": "",
+   "kind": "year",
+   "area": "",
+   "sign": "Libra",
+   "postIds": [
+    "6b1539ea6f7991d6c5368cbf",
+    "6b15ae6953f3e69d92df6a24"
+   ]
+  },
+  {
+   "folder": "sg-001-aries-2027-es",
+   "n": "",
+   "kind": "year",
+   "area": "",
+   "sign": "Aries",
+   "postIds": [
+    "6b148af41835e1e9e9eead97",
+    "6b1478508f3fff7d728941f1"
+   ]
+  },
+  {
+   "folder": "i-001-pisces-5-things-es",
+   "n": "",
+   "kind": "five",
+   "area": "",
+   "sign": "Pisces",
+   "postIds": [
+    "6b148af56f7991d6c5e91596",
+    "6b15864db623788d98b4047f"
+   ]
+  },
+  {
+   "folder": "sg-003-gemini-2027-es",
+   "n": "",
+   "kind": "year",
+   "area": "",
+   "sign": "Gemini",
+   "postIds": [
+    "6b148af6b4760ec00e1e17a0",
+    "6b15864f584d9bf481d3e548"
+   ]
+  },
+  {
+   "folder": "a-012-libra-2027-es",
+   "n": "",
+   "kind": "year",
+   "area": "",
+   "sign": "Libra",
+   "postIds": [
+    "6b148af71835e1e9e9eeae51",
+    "6b15865153f3e69d92c7757f"
+   ]
+  },
+  {
+   "folder": "j-004-born-3-12-21-30-hi",
+   "n": "J4",
+   "kind": "birth",
+   "area": "",
+   "sign": null,
+   "postIds": [
+    "6b1577814fccdeeaa8885cd7",
+    "6b15ae6b53f3e69d92df6b97"
+   ]
+  },
+  {
+   "folder": "a-011-sagittarius-2027-hi",
+   "n": "",
+   "kind": "year",
+   "area": "",
+   "sign": "Sagittarius",
+   "postIds": [
+    "6b165b29171fd13e2f751329",
+    "6b165b2b66486dea50ae06d9"
+   ]
+  },
+  {
+   "folder": "a-003-leo-2027-hi",
+   "n": "",
+   "kind": "year",
+   "area": "",
+   "sign": "Leo",
+   "postIds": [
+    "6b1685813697a9e66e164b05",
+    "6b1685836a04f8c9505a1a6a"
+   ]
+  },
+  {
+   "folder": "a-017-cancer-love-2027-hi",
+   "n": "",
+   "kind": "area",
+   "area": "love",
+   "sign": "Cancer",
+   "postIds": [
+    "6b1717ddf7feee742bc7df62",
+    "6b1717dfe12f9c771310829c"
+   ]
+  },
+  {
+   "folder": "ag-005-rahu-mahadasha-hi",
+   "n": "",
+   "kind": "topic",
+   "area": "",
+   "sign": null,
+   "postIds": [
+    "6b179f7bee2d0d488217c8e9",
+    "6b179f7ceec48920d0eee4b7"
+   ]
+  },
+  {
+   "folder": "j-004-born-3-12-21-30-es",
+   "n": "J4",
+   "kind": "birth",
+   "area": "",
+   "sign": null,
+   "postIds": [
+    "6b15caec5a62e4e01aeb4f6d",
+    "6b16a230fbe82883f884a905"
+   ]
+  },
+  {
+   "folder": "a-011-sagittarius-2027-es",
+   "n": "",
+   "kind": "year",
+   "area": "",
+   "sign": "Sagittarius",
+   "postIds": [
+    "6b15caed16ab0e50caabb481",
+    "6b16a2338263a50bd96b6293"
+   ]
+  },
+  {
+   "folder": "a-003-leo-2027-es",
+   "n": "",
+   "kind": "year",
+   "area": "",
+   "sign": "Leo",
+   "postIds": [
+    "6b15caee16ab0e50caabb4c5",
+    "6b16a235fbe82883f884ad21"
+   ]
+  },
+  {
+   "folder": "a-017-cancer-love-2027-es",
+   "n": "",
+   "kind": "area",
+   "area": "love",
+   "sign": "Cancer",
+   "postIds": [
+    "6b15caef16ab0e50caabb51b",
+    "6b16a236fbe82883f884af04"
+   ]
+  },
+  {
+   "folder": "ag-005-rahu-mahadasha-es",
+   "n": "",
+   "kind": "topic",
+   "area": "",
+   "sign": null,
+   "postIds": [
+    "6b165b2a34ef1bbed709ad3d",
+    "6b16a238fbe82883f884b038"
+   ]
+  },
+  {
+   "folder": "a-035-sagittarius-money-2027",
+   "n": "A35",
+   "kind": "area",
+   "area": "money",
+   "sign": "Sagittarius",
+   "postIds": [
+    "6b1b46ad80989d4a16b416c2",
+    "6b1b46af0b61813c3cb174a7"
+   ]
+  },
+  {
+   "folder": "f-029-virgo-saturn-direct-hi",
+   "n": "F29",
+   "kind": "event",
+   "area": "",
+   "sign": "Virgo",
+   "postIds": [
+    "6b17c49f6e225e329e0b5e52",
+    "6b17c4a0a8422f2166cfc3f8"
+   ]
+  },
+  {
+   "folder": "sg-002-taurus-2027-hi",
+   "n": "",
+   "kind": "year",
+   "area": "",
+   "sign": "Taurus",
+   "postIds": [
+    "6b17d7cdda1cd13e109c68fb",
+    "6b17d7cf3faee62906b8f915"
+   ]
+  },
+  {
+   "folder": "a-051-capricorn-best-year-marriage-hi",
+   "n": "A51",
+   "kind": "year",
+   "area": "",
+   "sign": "Capricorn",
+   "postIds": [
+    "6b186f26afcfe904d1bd0c5e",
+    "6b186f2bf9df6c0f0aa3b0ad"
+   ]
+  },
+  {
+   "folder": "sg-002-taurus-2027-es",
+   "n": "",
+   "kind": "year",
+   "area": "",
+   "sign": "Taurus",
+   "postIds": [
+    "6b171a1148e0166de66d68fa"
+   ]
+  },
+  {
+   "folder": "a-009-virgo-2027-es",
+   "n": "",
+   "kind": "year",
+   "area": "",
+   "sign": "Virgo",
+   "postIds": [
+    "6b171a0c48e0166de66d667d",
+    "6b171a12505fea916558797a"
+   ]
+  },
+  {
+   "folder": "a-051-capricorn-best-year-marriage-es",
+   "n": "A51",
+   "kind": "year",
+   "area": "",
+   "sign": "Capricorn",
+   "postIds": [
+    "6b171a0d48e0166de66d6742",
+    "6b171a13b29674f3b7ac4218"
+   ]
+  },
+  {
+   "folder": "f-029-virgo-saturn-direct-es",
+   "n": "F29",
+   "kind": "event",
+   "area": "",
+   "sign": "Virgo",
+   "postIds": [
+    "6b1826f513bd728cbdaffeea",
+    "6b1826fa9ef40ffa32b9af00"
+   ]
+  },
+  {
+   "folder": "y-001-capricorn-2027-better",
+   "n": "Y1",
+   "kind": "better",
+   "area": "",
+   "sign": "Capricorn",
+   "postIds": [
+    "6b17d7c83faee62906b8f5a3",
+    "6b17d7c94f35e057210ca17c"
+   ]
+  },
+  {
+   "folder": "i-008-libra-5-things-hi",
+   "n": "I8",
+   "kind": "five",
+   "area": "",
+   "sign": "Libra",
+   "postIds": [
+    "6b18f0f7e1411cd08781ce60",
+    "6b18f0f99deff8d778f34fb3"
+   ]
+  },
+  {
+   "folder": "i-008-libra-5-things-es",
+   "n": "I8",
+   "kind": "five",
+   "area": "",
+   "sign": "Libra",
+   "postIds": [
+    "6b186f28c50cfc3bc3b814b2",
+    "6b186f2fc50cfc3bc3b81a4b"
+   ]
+  },
+  {
+   "folder": "a-052-pisces-best-year-love-es",
+   "n": "A52",
+   "kind": "area",
+   "area": "love",
+   "sign": "Pisces",
+   "postIds": [
+    "6b186f29f9df6c0f0aa3b004",
+    "6b186f31afcfe904d1bd0f76"
+   ]
+  },
+  {
+   "folder": "a-035-sagittarius-money-2027-es",
+   "n": "A35",
+   "kind": "area",
+   "area": "money",
+   "sign": "Sagittarius",
+   "postIds": [
+    "6b186f2af9df6c0f0aa3b044",
+    "6b186f32e675fd7b1e5668c5"
+   ]
+  },
+  {
+   "folder": "s-001-start-here",
+   "n": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "postIds": [
+    "6b19b31a533368ab7353ca69"
+   ]
+  },
+  {
+   "folder": "edu-001-three-signs",
+   "n": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "postIds": [
+    "6b19f52fc48a849739682fc9"
+   ]
+  },
+  {
+   "folder": "y-005-cancer-2027-better",
+   "n": "Y5",
+   "kind": "better",
+   "area": "",
+   "sign": "Cancer",
+   "postIds": [
+    "6b1ba1f8f8a960ad80f3bb59",
+    "6b1ba1fcf8a960ad80f3bb62"
+   ]
+  },
+  {
+   "folder": "f-010-gemini-nodes",
+   "n": "F10",
+   "kind": "event",
+   "area": "",
+   "sign": "Gemini",
+   "postIds": [
+    "6b1ba1fdf8a960ad80f3bb64"
+   ]
+  },
+  {
+   "folder": "pov-001-capricorn-new-year",
+   "n": "PV1",
+   "kind": "",
+   "area": "",
+   "sign": "Capricorn",
+   "postIds": [
+    "6b1c9220bc9ba00e32395d74",
+    "6b1c9221eb81417f37de5c02"
+   ]
+  },
+  {
+   "folder": "p-001-venus-in-scorpio",
+   "n": "P1",
+   "kind": "",
+   "area": "",
+   "sign": "Scorpio",
+   "postIds": [
+    "6b1c9683bc9ba00e323a793e",
+    "6b1c9688eb81417f37df82cd"
+   ]
+  },
+  {
+   "folder": "mp-001-meet-saturn",
+   "n": "MP1",
+   "kind": "myth",
+   "area": "",
+   "sign": null,
+   "postIds": [
+    "6b1c9684e4127730e1318672",
+    "6b1c9689e4127730e1318ab2"
+   ]
+  },
+  {
+   "folder": "r-001-new-year-resolutions-p1",
+   "n": "R1",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "postIds": [
+    "6b1c9686e4127730e1318673",
+    "6b1c968ae4127730e1318ab3"
+   ]
+  },
+  {
+   "folder": "edu-002-birth-time",
+   "n": "E2",
+   "kind": "sign",
+   "area": "",
+   "sign": "Pisces",
+   "postIds": [
+    "6b1c9687eb81417f37df82cc",
+    "6b1c968bf30f22d70699a795"
+   ]
+  },
+  {
+   "folder": "pov-003-leo-new-haircut",
+   "n": "PV3",
+   "kind": "",
+   "area": "",
+   "sign": "Leo",
+   "postIds": [
+    "6b1c9b546424bceeb2ec7293",
+    "6b1c9b55bc9ba00e323b8c67"
+   ]
+  }
+ ],
+ "errors": []
+}

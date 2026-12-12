@@ -1,0 +1,223 @@
+{
+  "slug": "leo-2027",
+  "kind": "year",
+  "published": "2026-12-06",
+  "signs": [
+    "Leo"
+  ],
+  "eyebrow": "Guía · Leo · 2027",
+  "title": [
+    "Leo: tu 2027,",
+    "mes a mes."
+  ],
+  "summary": "Descansa al principio y ruge en junio. Los cuatro capítulos del año de Leo, para qué sirve cada mes y las fechas que conviene conocer.",
+  "film": "Leo: tu 2027 en 60 segundos",
+  "chapters": [
+    {
+      "dates": "1 ene a 23 ene",
+      "tag": "Cerrar ciclos",
+      "name": "Terminar con fuerza",
+      "best": false,
+      "text": "La suerte sigue sobre tu signo, como ha estado desde finales de 2026. La gente se fija en ti, las puertas se abren con más facilidad que de costumbre y lo que pides suele ser escuchado. Es una ventana corta, de unas tres semanas, y es el final de una buena racha, no el comienzo de una.",
+      "do": "Termina lo que empezaste, pide lo que quieres y deja los acuerdos por escrito antes del 24.",
+      "avoid": "Empezar algo grande que necesite meses de energía para sostenerse."
+    },
+    {
+      "dates": "24 ene a 24 jun",
+      "tag": "Descanso",
+      "name": "La etapa tranquila",
+      "best": false,
+      "text": "La suerte pasa a tu casa del descanso y del soltar, y se queda ahí cinco meses. El avance se siente más lento y más privado, y puede que quieras dormir más y pasar más tiempo a solas que de costumbre. Ese es justamente el sentido de esta etapa: es para recuperarte, para cerrar capítulos viejos y para el trabajo hecho en silencio, lejos de las miradas. Los gastos pueden subir un poco, muchas veces en viajes, en salud o en ayudar a alguien. Hasta junio la presión más pesada del año también está sobre tu casa de las transformaciones profundas, así que lo que ya cumplió su ciclo tiende a terminar ahora.",
+      "do": "Descansa de verdad, despeja lo que ya terminó, aprende algo y planea el verano en detalle.",
+      "avoid": "Los grandes lanzamientos públicos, y leer un mes lento como señal de que algo anda mal."
+    },
+    {
+      "dates": "25 jun a 25 nov",
+      "tag": "Tu ventana",
+      "name": "La suerte vuelve a tu signo",
+      "best": true,
+      "text": "La parte más fuerte de tu año. La suerte vuelve a tu propio signo por cinco meses, y se interpreta como el momento de hacerte ver, de sentirte más tú y de empezar algo nuevo. También mira con buenos ojos el romance, la pareja y a los maestros y mentores. Del 2 de junio al 18 de octubre la presión pesada del año pasa de las transformaciones profundas a tu casa de la suerte y el aprendizaje, así que el esfuerzo empieza a sentirse como algo que lleva a alguna parte. Las dos cosas coinciden de julio a mediados de octubre, y eso es lo mejor de todo.",
+      "do": "Empieza, postúlate, muestra tu trabajo, viaja, estudia y di que sí cuando te inviten a entrar.",
+      "avoid": "Esperar a sentirte completamente listo. La ventana se cierra el 25 de noviembre."
+    },
+    {
+      "dates": "26 nov a 31 dic",
+      "tag": "Dinero",
+      "name": "Construir sobre eso",
+      "best": false,
+      "text": "La suerte pasa a tu casa del dinero, la familia y la palabra. Lo que empezaste en verano puede empezar a dar frutos, el hogar importa más y las palabras pesan, así que cuenta mucho cómo dices las cosas. La presión más lenta ha vuelto a tu casa de las transformaciones profundas desde el 19 de octubre, así que algunos asuntos todavía piden paciencia y no se pueden apurar.",
+      "do": "Pon en orden tus finanzas, dedícale tiempo a la familia y cumple las promesas que hiciste en verano.",
+      "avoid": "Gastar las ganancias antes de que lleguen."
+    }
+  ],
+  "months": [
+    {
+      "m": "Enero",
+      "tag": "Cerrar ciclos",
+      "best": false,
+      "text": "La suerte está sobre tu signo hasta el 23, así que las tres primeras semanas son para terminar cosas y pedir lo que quieres. Envía la solicitud, ten esa conversación, firma lo que ya está listo. Desde el 24 el ritmo baja, y es lo esperado."
+    },
+    {
+      "m": "Febrero",
+      "tag": "Descanso",
+      "best": false,
+      "text": "La etapa tranquila empieza en serio. Haz menos a propósito y duerme más. El trabajo tras bambalinas sale bien: investigar, practicar, ahorrar, prepararte. No leas un avance lento como un fracaso; nada está hecho para florecer este mes."
+    },
+    {
+      "m": "Marzo",
+      "tag": "Descanso",
+      "best": false,
+      "text": "Un buen mes para despejar: proyectos viejos, desorden, hábitos que te agotan y compromisos que aceptaste por obligación. Los finales de ahora le hacen espacio a junio. Si algo ya terminó hace tiempo, este es el mes para decirlo."
+    },
+    {
+      "m": "Abril",
+      "tag": "Descanso",
+      "best": false,
+      "text": "El mes más introspectivo del año. El tiempo a solas, un retiro o simplemente un buen descanso son tiempo bien usado. Vigila tus gastos, porque tienden a subir poco a poco. Por tradición, el trabajo interior, la oración o la meditación se ven favorecidos ahora."
+    },
+    {
+      "m": "Mayo",
+      "tag": "Descanso",
+      "best": false,
+      "text": "Planea en silencio. Esboza lo que quieres empezar en verano, reúne a las personas y las herramientas, y prueba tu idea con alguien de confianza. Aguarda unas semanas más para el lanzamiento en sí: el mismo plan aterriza mejor en julio."
+    },
+    {
+      "m": "Junio",
+      "tag": "El giro",
+      "best": false,
+      "text": "El giro del año. Desde el 2 todo se siente más ligero y los planes a largo plazo vuelven a tener sentido. El 25 la suerte vuelve a tu signo. Usa las tres primeras semanas para terminar de descansar, así empiezas la ventana con energía."
+    },
+    {
+      "m": "Julio",
+      "tag": "Tu ventana",
+      "best": true,
+      "text": "Empieza lo nuevo. Los primeros pasos que das ahora se interpretan como algo que rinde bien durante el resto del año, así que este es el mes para el lanzamiento que guardaste en mayo. Tu confianza regresa, y la gente responde a ella."
+    },
+    {
+      "m": "Agosto",
+      "tag": "Tu ventana",
+      "best": true,
+      "text": "Hazte ver. Dile que sí a las invitaciones, propón tu nombre y deja que la gente sepa a qué te dedicas. Es un buen mes para conocer a alguien, y para hacer más oficial una relación que ya tienes."
+    },
+    {
+      "m": "Septiembre",
+      "tag": "Tu ventana",
+      "best": true,
+      "text": "Bueno para viajes, estudios y maestros. Un mentor, un curso o un viaje pueden abrir una puerta que el esfuerzo solo no ha abierto. Si has pensado en aprender algo en serio, inscríbete ahora."
+    },
+    {
+      "m": "Octubre",
+      "tag": "Tu ventana",
+      "best": true,
+      "text": "Insiste en lo que está funcionando, sobre todo antes del 18, mientras dura la etapa más ligera. Después del 19 la presión más lenta vuelve a tu casa de las transformaciones profundas, así que termina primero las partes difíciles de un proyecto."
+    },
+    {
+      "m": "Noviembre",
+      "tag": "Tu ventana",
+      "best": false,
+      "text": "La suerte sigue sobre tu signo hasta el 25. Usa esas semanas para asegurar lo que empezaste: confirma, firma, entrega. Desde el 26 el foco pasa al dinero y la familia, y el tono se vuelve más práctico."
+    },
+    {
+      "m": "Diciembre",
+      "tag": "Dinero",
+      "best": false,
+      "text": "El dinero, la familia y tu manera de hablar pasan a primer plano. Revisa tus finanzas, pasa tiempo en casa y elige tus palabras con cuidado. Las transformaciones profundas vuelven a pedir paciencia; deja que tomen el tiempo que necesiten."
+    }
+  ],
+  "allYear": "Tu casa del trabajo diario y los rivales está activa todo el año. El esfuerzo constante se interpreta como lo que te hace ganarle a la competencia, así que mantén tus rutinas.",
+  "note": "Las fechas están en hora del Este de Estados Unidos. Astrología védica (sideral), leída por signo lunar.",
+  "imageAlt": "Maya en su colina sostiene una bandera de Leo, con un león a su lado",
+  "kindLabel": "Guía del año",
+  "readTime": "7 min de lectura",
+  "inside": [
+    "El año en cuatro capítulos, cada uno con qué hacer y qué evitar",
+    "Trabajo, amor, dinero, energía y hogar, uno por uno",
+    "Los doce meses, con tus mejores meses marcados",
+    "Las seis fechas que importan, y por qué el año se lee así"
+  ],
+  "intro": [
+    "Si eres Leo por tu signo lunar, 2027 tiene una forma clara: una primera mitad tranquila y una segunda mitad fuerte. La suerte deja tu signo a finales de enero y vuelve a finales de junio, y casi todo lo demás en el año se acomoda alrededor de esas dos fechas.",
+    "Eso hace que el año sea más fácil de planear que la mayoría. Los primeros cinco meses premian el descanso, los cierres y la preparación. Los cinco meses siguientes premian la visibilidad y los comienzos. Quienes pelean contra la mitad tranquila suelen llegar cansados a junio; quienes la aprovechan llegan listos."
+  ],
+  "areas": [
+    {
+      "name": "Trabajo y carrera",
+      "text": "Todo el año tu casa del trabajo diario y la competencia está activa, y se interpreta como la capacidad de superar a tus rivales con esfuerzo constante. En la primera mitad, haz el trabajo poco vistoso: habilidades, preparación, ponerte al día con lo pendiente. Desde finales de junio eres mucho más visible, y de julio a mediados de octubre es el momento de postularte, lanzar y pedir más."
+    },
+    {
+      "name": "Amor y relaciones",
+      "text": "La primera mitad es privada y algo retraída, mejor para entender qué quieres que para conocer gente. Del 25 de junio al 25 de noviembre la suerte sobre tu signo mira directamente a tus casas del romance y de la pareja, la etapa del año que más apoya conocer a alguien o profundizar lo que ya tienes."
+    },
+    {
+      "name": "Dinero",
+      "text": "Cuenta con que los gastos suban entre finales de enero y finales de junio, y puede que el dinero compartido, las deudas o los trámites necesiten orden y paciencia. Las cosas se aligeran desde junio. Desde el 26 de noviembre la suerte está sobre tu casa de los ingresos y los ahorros, así que el año tiende a terminar sobre un terreno más firme que el de su inicio."
+    },
+    {
+      "name": "Energía y bienestar",
+      "text": "Tu energía está más baja en la primera mitad, y así debe ser. Cuida tu sueño y toma el descanso como parte del plan. Este año las rutinas rinden más que los arranques, así que elige dos o tres hábitos y mantenlos. Desde finales de junio tu vitalidad y tu confianza vuelven de forma notable."
+    },
+    {
+      "name": "Hogar y familia",
+      "text": "En la etapa tranquila, la casa funciona mejor como refugio, y es un buen momento para hacerla más serena. La familia vuelve a pasar al frente desde finales de noviembre, con apoyo que va y viene en ambas direcciones."
+    },
+    {
+      "name": "Viajes y aprendizaje",
+      "text": "Del 2 de junio al 18 de octubre se favorecen el estudio serio y los viajes con un propósito, y un maestro o mentor puede tener un papel real. En la primera mitad te sientan mejor los viajes más tranquilos: retiros, tiempo lejos a solas, lugares muy distintos de tu vida de siempre."
+    }
+  ],
+  "dates": [
+    {
+      "date": "23 ene",
+      "text": "El último día en que la suerte está sobre tu signo en esta vuelta. Pide y firma antes."
+    },
+    {
+      "date": "24 ene",
+      "text": "Empieza la etapa tranquila. Dura hasta el 24 de junio."
+    },
+    {
+      "date": "2 jun",
+      "text": "La presión pesada del año se levanta. La etapa más ligera dura hasta el 18 de octubre."
+    },
+    {
+      "date": "25 jun",
+      "text": "La suerte vuelve a tu signo. Se abre tu ventana."
+    },
+    {
+      "date": "19 oct",
+      "text": "Vuelve la presión más lenta. Termina antes de esa fecha las partes difíciles."
+    },
+    {
+      "date": "25 nov",
+      "text": "Se cierra tu ventana. Desde el 26, el foco está en el dinero y la familia."
+    }
+  ],
+  "why": [
+    {
+      "name": "Júpiter, el planeta de la suerte y el crecimiento",
+      "text": "Júpiter está en Leo, tu propio signo, hasta el 23 de enero. Retrocede a Cáncer, tu casa doce, la del descanso y el soltar, del 24 de enero al 24 de junio, y luego regresa a Leo del 25 de junio al 25 de noviembre antes de pasar a Virgo, tu casa dos, la del dinero y la familia."
+    },
+    {
+      "name": "Saturno, el planeta de la paciencia y el esfuerzo",
+      "text": "Saturno pasa la mayor parte del año en Piscis, tu casa ocho, la de las transformaciones profundas. Del 2 de junio al 18 de octubre avanza a Aries, tu casa nueve, la de la suerte y el aprendizaje, y por eso esos meses se sienten más ligeros."
+    },
+    {
+      "name": "Rahu y Ketu, los nodos de la Luna",
+      "text": "Rahu está en Capricornio todo el año, tu casa seis, la del trabajo diario y los rivales, que por tradición es un buen lugar para él. Ketu está enfrente, en Cáncer, tu casa doce, y suma a la atracción hacia el descanso y la vida interior."
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Esto es para mi signo solar o para mi signo lunar?",
+      "a": "Para tu signo lunar. La astrología védica lee el año desde el signo en el que estaba la Luna cuando naciste, que muchas veces es distinto del signo solar que casi todos conocen."
+    },
+    {
+      "q": "Soy Leo de signo solar. ¿Esto aplica para mí?",
+      "a": "Solo si tu Luna también está en Leo. Muchas personas con el Sol en Leo tienen la Luna en otro signo. Tu carta astral te lo muestra en unos segundos."
+    },
+    {
+      "q": "¿Qué tan exactas son las fechas?",
+      "a": "Las fechas se calculan a partir de las posiciones reales de los planetas, en hora del Este de Estados Unidos. Son las mismas para todas las personas con la Luna en Leo. Lo que significan para ti en detalle depende del resto de tu carta."
+    }
+  ],
+  "liveAt": "2026-12-06T20:47:52.000Z"
+}
