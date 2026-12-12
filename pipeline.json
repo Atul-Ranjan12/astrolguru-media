@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-12T06:12:08Z",
- "commit": "ba2a6bc",
+ "generatedAt": "2026-12-12T11:11:05Z",
+ "commit": "cac3f85",
  "perDay": 5,
  "slotsET": [
   "02:00",
@@ -1449,6 +1449,12 @@
    ]
   },
   {
+   "key": "be",
+   "name": "BE: \"<Sign>: 5 things you must do before 2026 ends\" (04:00 UTC). Stops after Dec 30 2026.",
+   "slot": "",
+   "items": []
+  },
+  {
    "key": "e",
    "name": "All about <Sign> in 60 seconds (stopped Nov 28)",
    "slot": "none",
@@ -2075,6 +2081,12 @@
      "state": "waiting"
     }
    ]
+  },
+  {
+   "key": "fo",
+   "name": "FO: \"<Sign>: 3 things to focus on in 2027\" (07:00 UTC).",
+   "slot": "",
+   "items": []
   },
   {
    "key": "g",
@@ -3098,6 +3110,12 @@
    ]
   },
   {
+   "key": "mc",
+   "name": "MC: \"<Sign>: 1 major change coming in 2027\" (22:00 UTC).",
+   "slot": "",
+   "items": []
+  },
+  {
    "key": "v",
    "name": "Five things a sign should avoid in 2027 (V)",
    "slot": "8:00 PM ET (02:00 Vienna), Instagram and YouTube",
@@ -3376,6 +3394,78 @@
   }
  ],
  "films": [
+  {
+   "n": "FO1",
+   "title": "Leo: 3 things to focus on in 2027",
+   "folder": "s2-leo-focus-2027",
+   "dueAt": "2026-12-14T07:00:00.000Z",
+   "when": "Mon Dec 14, 2:00 AM ET",
+   "guide": "https://www.astrolguru.com/guides/leo-focus-2027",
+   "services": [],
+   "postIds": [],
+   "note": "",
+   "replaced": ""
+  },
+  {
+   "n": "BE2",
+   "title": "Aries: 5 things you must do before 2026 ends",
+   "folder": "be-002-aries-before-2026-ends",
+   "dueAt": "2026-12-14T04:00:00.000Z",
+   "when": "Sun Dec 13, 11:00 PM ET",
+   "guide": "https://www.astrolguru.com/guides/aries-before-2026-ends",
+   "services": [],
+   "postIds": [],
+   "note": "",
+   "replaced": ""
+  },
+  {
+   "n": "MC1",
+   "title": "Pisces: 1 major change coming in 2027",
+   "folder": "s3-pisces-major-change-2027",
+   "dueAt": "2026-12-13T22:00:00.000Z",
+   "when": "Sun Dec 13, 5:00 PM ET",
+   "guide": "https://www.astrolguru.com/guides/pisces-major-change-2027",
+   "services": [],
+   "postIds": [],
+   "note": "",
+   "replaced": ""
+  },
+  {
+   "n": "FO2",
+   "title": "Gemini: 3 things to focus on in 2027",
+   "folder": "fo-002-gemini-focus-2027",
+   "dueAt": "2026-12-13T07:00:00.000Z",
+   "when": "Sun Dec 13, 2:00 AM ET",
+   "guide": "https://www.astrolguru.com/guides/gemini-focus-2027",
+   "services": [
+    "youtube",
+    "instagram"
+   ],
+   "postIds": [
+    "6b1d2b74f30f22d706bfd97e",
+    "6b1d2b786424bceeb21148e2"
+   ],
+   "note": "",
+   "replaced": ""
+  },
+  {
+   "n": "BE1",
+   "title": "Scorpio: 5 things you must do before 2026 ends",
+   "folder": "s1-scorpio-before-2026-ends",
+   "dueAt": "2026-12-13T04:00:00.000Z",
+   "when": "Sat Dec 12, 11:00 PM ET",
+   "guide": "https://www.astrolguru.com/guides/scorpio-before-2026-ends",
+   "services": [
+    "youtube",
+    "instagram"
+   ],
+   "postIds": [
+    "6b1d2b73eb81417f370464ac",
+    "6b1d2b776424bceeb211466b"
+   ],
+   "note": "",
+   "replaced": ""
+  },
   {
    "n": "M5",
    "title": "Why is Aries a ram? The golden fleece",
