@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-12T10:32:40Z",
- "commit": "e7a6224",
+ "generatedAt": "2026-12-12T11:09:45Z",
+ "commit": "d4487c2",
  "horizonDays": 14,
  "bufferHoursAhead": 30,
  "accounts": [
@@ -3942,6 +3942,54 @@
    "posts": []
   },
   {
+   "account": "astrolguru",
+   "at": "2026-12-13T04:00:00.000Z",
+   "title": "Scorpio: 5 things you must do before 2026 ends",
+   "kind": "topic",
+   "area": "",
+   "sign": "Scorpio",
+   "lang": "en",
+   "folder": "s1-scorpio-before-2026-ends",
+   "n": "BE1",
+   "posts": [
+    {
+     "service": "youtube",
+     "status": "queued",
+     "postId": "6b1d2b73eb81417f370464ac"
+    },
+    {
+     "service": "instagram",
+     "status": "queued",
+     "postId": "6b1d2b776424bceeb211466b"
+    }
+   ],
+   "state": "queued"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-13T07:00:00.000Z",
+   "title": "Gemini: 3 things to focus on in 2027",
+   "kind": "event",
+   "area": "",
+   "sign": "Gemini",
+   "lang": "en",
+   "folder": "fo-002-gemini-focus-2027",
+   "n": "FO2",
+   "posts": [
+    {
+     "service": "youtube",
+     "status": "queued",
+     "postId": "6b1d2b74f30f22d706bfd97e"
+    },
+    {
+     "service": "instagram",
+     "status": "queued",
+     "postId": "6b1d2b786424bceeb21148e2"
+    }
+   ],
+   "state": "queued"
+  },
+  {
    "account": "astrolguru_india",
    "at": "2026-12-13T07:30:00.000Z",
    "state": "planned",
@@ -4006,14 +4054,16 @@
    "posts": [
     {
      "service": "youtube",
-     "status": "waiting"
+     "status": "queued",
+     "postId": "6b1d2b75bc9ba00e32601796"
     },
     {
      "service": "instagram",
-     "status": "waiting"
+     "status": "queued",
+     "postId": "6b1d2b79f30f22d706bfda67"
     }
    ],
-   "state": "waiting"
+   "state": "queued"
   },
   {
    "account": "astrolguru_spain",
@@ -4042,6 +4092,28 @@
    "posts": []
   },
   {
+   "account": "astrolguru",
+   "at": "2026-12-13T22:00:00.000Z",
+   "title": "Pisces: 1 major change coming in 2027",
+   "kind": "myth",
+   "area": "",
+   "sign": "Pisces",
+   "lang": "en",
+   "folder": "s3-pisces-major-change-2027",
+   "n": "MC1",
+   "posts": [
+    {
+     "service": "youtube",
+     "status": "waiting"
+    },
+    {
+     "service": "instagram",
+     "status": "waiting"
+    }
+   ],
+   "state": "waiting"
+  },
+  {
    "account": "astrolguru_spain",
    "at": "2026-12-14T01:00:00.000Z",
    "state": "planned",
@@ -4066,6 +4138,50 @@
    "lang": "hi",
    "series": "main",
    "posts": []
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-14T04:00:00.000Z",
+   "title": "Aries: 5 things you must do before 2026 ends",
+   "kind": "topic",
+   "area": "",
+   "sign": "Aries",
+   "lang": "en",
+   "folder": "be-002-aries-before-2026-ends",
+   "n": "BE2",
+   "posts": [
+    {
+     "service": "youtube",
+     "status": "waiting"
+    },
+    {
+     "service": "instagram",
+     "status": "waiting"
+    }
+   ],
+   "state": "waiting"
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-14T07:00:00.000Z",
+   "title": "Leo: 3 things to focus on in 2027",
+   "kind": "event",
+   "area": "",
+   "sign": "Leo",
+   "lang": "en",
+   "folder": "s2-leo-focus-2027",
+   "n": "FO1",
+   "posts": [
+    {
+     "service": "youtube",
+     "status": "waiting"
+    },
+    {
+     "service": "instagram",
+     "status": "waiting"
+    }
+   ],
+   "state": "waiting"
   },
   {
    "account": "astrolguru_india",
@@ -6381,6 +6497,28 @@
    ]
   },
   {
+   "folder": "s1-scorpio-before-2026-ends",
+   "n": "BE1",
+   "kind": "topic",
+   "area": "",
+   "sign": "Scorpio",
+   "postIds": [
+    "6b1d2b73eb81417f370464ac",
+    "6b1d2b776424bceeb211466b"
+   ]
+  },
+  {
+   "folder": "fo-002-gemini-focus-2027",
+   "n": "FO2",
+   "kind": "event",
+   "area": "",
+   "sign": "Gemini",
+   "postIds": [
+    "6b1d2b74f30f22d706bfd97e",
+    "6b1d2b786424bceeb21148e2"
+   ]
+  },
+  {
    "folder": "t-001-full-moon-nov24",
    "n": "list",
    "kind": "list",
@@ -7025,6 +7163,17 @@
    "postIds": [
     "6b1c9687eb81417f37df82cc",
     "6b1c968bf30f22d70699a795"
+   ]
+  },
+  {
+   "folder": "r-001-new-year-resolutions-p2",
+   "n": "R1",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "postIds": [
+    "6b1d2b75bc9ba00e32601796",
+    "6b1d2b79f30f22d706bfda67"
    ]
   },
   {
