@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-19T07:11:01Z",
- "commit": "8514ff56",
+ "generatedAt": "2026-12-19T09:45:39Z",
+ "commit": "4cc8633",
  "horizonDays": 14,
  "bufferHoursAhead": 30,
  "accounts": [
@@ -4232,11 +4232,12 @@
    "posts": [
     {
      "service": "instagram",
-     "status": "queued",
-     "postId": "6b25560a818e37f1e72b41ae"
+     "status": "sent",
+     "postId": "6b25560a818e37f1e72b41ae",
+     "link": "https://www.instagram.com/reel/DhH9bKTP02-/"
     }
    ],
-   "state": "queued"
+   "state": "sent"
   },
   {
    "account": "astrolguru",
@@ -4286,6 +4287,25 @@
    "folder": "a-053-cancer-best-year-es",
    "n": "A53",
    "posts": []
+  },
+  {
+   "account": "astrolguru",
+   "at": "2026-12-19T15:00:00Z",
+   "title": "Aquarius: your Sade Sati ends in 2027",
+   "kind": "",
+   "area": "",
+   "sign": "Aquarius",
+   "lang": "en",
+   "folder": "ss-001-aquarius-sade-sati-ends-2027",
+   "n": "SS1",
+   "posts": [
+    {
+     "service": "instagram",
+     "status": "queued",
+     "postId": "6b265243b69b913abbb83f8e"
+    }
+   ],
+   "state": "queued"
   },
   {
    "account": "astrolguru_india",
@@ -5792,6 +5812,19 @@
   {
    "account": "astrolguru_india",
    "at": "2027-01-02T02:30:00.000Z",
+   "state": "planned",
+   "estimate": true,
+   "title": "",
+   "kind": "",
+   "area": "",
+   "sign": null,
+   "lang": "hi",
+   "series": "main",
+   "posts": []
+  },
+  {
+   "account": "astrolguru_india",
+   "at": "2027-01-02T07:30:00.000Z",
    "state": "planned",
    "estimate": true,
    "title": "",
@@ -7967,6 +8000,16 @@
    "sign": "Pisces",
    "postIds": [
     "6b212d721c9f688625a75b0e"
+   ]
+  },
+  {
+   "folder": "ss-001-aquarius-sade-sati-ends-2027",
+   "n": "SS1",
+   "kind": "",
+   "area": "",
+   "sign": "Aquarius",
+   "postIds": [
+    "6b265243b69b913abbb83f8e"
    ]
   }
  ],
